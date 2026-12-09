@@ -1,0 +1,340 @@
+{
+ "n": 40,
+ "objectives": [
+  "Reconocer para qué se usa un ejemplo o una analogía.",
+  "Entender los límites de una analogía (the analogy has limits).",
+  "Practicar 4 respuestas cortas y una charla técnica."
+ ],
+ "vocab": {
+  "theme": "Redes y analogías",
+  "words": [
+   [
+    "analogy",
+    "noun",
+    "a comparison to explain an idea",
+    "analogía",
+    "The analogy helps explain the process."
+   ],
+   [
+    "packet",
+    "noun",
+    "a small unit of data",
+    "paquete",
+    "Data is sent in packets."
+   ],
+   [
+    "reassemble",
+    "verb",
+    "to put back together",
+    "reensamblar",
+    "The receiver reassembles the message."
+   ],
+   [
+    "sequence",
+    "noun",
+    "an ordered series",
+    "secuencia",
+    "Each packet has a sequence number."
+   ],
+   [
+    "destination",
+    "noun",
+    "the place something is going to",
+    "destino",
+    "The destination address."
+   ],
+   [
+    "route",
+    "noun",
+    "a path from one place to another",
+    "ruta",
+    "Packets take different routes."
+   ],
+   [
+    "functional",
+    "adj",
+    "working properly",
+    "funcional",
+    "The network remains functional."
+   ],
+   [
+    "resend",
+    "verb",
+    "to send again",
+    "reenviar",
+    "Lost packets are resent."
+   ],
+   [
+    "abstract",
+    "adj",
+    "existing as an idea, not physical",
+    "abstracto",
+    "An abstract concept."
+   ],
+   [
+    "essentially",
+    "adv",
+    "basically",
+    "esencialmente",
+    "Essentially, it is a division of data."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d40.md",
+ "videos": {
+  "ids": [
+   "l-notes-2"
+  ],
+  "search": "TOEFL listening professor analogy example function"
+ },
+ "practice": [
+  {
+   "kind": "questions",
+   "id": "d40-p1",
+   "title": "Listen and Choose a Response (4)",
+   "minutes": 8,
+   "items": [
+    {
+     "id": "d40-c1",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "The syllabus says so, but you could confirm with the instructor.",
+      "Chapters are long.",
+      "Last is not first.",
+      "I covered my notebook."
+     ],
+     "answer": 0,
+     "explain": "Pide opinión → dato con sugerencia.",
+     "audio": {
+      "file": "audio/d40-c1.mp3",
+      "segments": [
+       {
+        "voice": "af_jessica",
+        "text": "Do you think the exam will cover the last chapter?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d40-c2",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Seats are soft.",
+      "Oh, my apologies. I'll move right away.",
+      "I think about it.",
+      "Sorry is a word."
+     ],
+     "answer": 1,
+     "explain": "Corrección cortés → disculpa.",
+     "audio": {
+      "file": "audio/d40-c2.mp3",
+      "segments": [
+       {
+        "voice": "bm_lewis",
+        "text": "I'm sorry, but I think you're sitting in my seat."
+       }
+      ]
+     }
+    },
+    {
+     "id": "d40-c3",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Reports are written.",
+      "Separately is long.",
+      "Together, I think. We can divide the analysis and compare results.",
+      "I would rather not report."
+     ],
+     "answer": 2,
+     "explain": "Pregunta de preferencia → elección y razón.",
+     "audio": {
+      "file": "audio/d40-c3.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "Which would you rather do: work on the lab report together or separately?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d40-c4",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Instructions are good.",
+      "I have seen movies.",
+      "Anyone is everyone.",
+      "They're posted on the course page under \"Week 5\"."
+     ],
+     "answer": 3,
+     "explain": "Pregunta por información → ubicación.",
+     "audio": {
+      "file": "audio/d40-c4.mp3",
+      "segments": [
+       {
+        "voice": "am_michael",
+        "text": "Has anyone seen the instructions for the assignment?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "id": "d40-p2",
+   "title": "Charla: packet switching y la analogía postal (≈ 190 palabras)",
+   "minutes": 15,
+   "audio": {
+    "file": "audio/d40-talk.mp3",
+    "segments": [
+     {
+      "voice": "am_eric",
+      "text": "To understand how data travels across the internet, imagine sending a very long letter through the postal system. Instead of mailing it as one giant package, you tear the letter into dozens of postcards, number each one, and drop them in different mailboxes."
+     },
+     {
+      "voice": "am_eric",
+      "text": "Each postcard may take a different route, and some may arrive late. But at the destination, the numbers let the receiver reassemble the message in the correct order. This is essentially how packet switching works. Data is divided into small packets, each carrying a destination address and a sequence number."
+     },
+     {
+      "voice": "am_eric",
+      "text": "Now, the analogy has limits. Postcards can get lost for days, while network packets are usually resent within milliseconds. Still, the comparison helps explain why the internet remains functional even when one route fails: the packets simply travel another way."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "d40-l1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the talk mainly about?",
+     "options": [
+      "How packet switching works, explained with an analogy",
+      "The history of the postal service",
+      "Why letters are better than email",
+      "How to fix a router"
+     ],
+     "answer": 0,
+     "explain": "Explica packet switching mediante la analogía postal."
+    },
+    {
+     "id": "d40-l2",
+     "type": "mcq",
+     "qtype": "organization",
+     "q": "Why does the professor compare data packets to postcards?",
+     "options": [
+      "To make an abstract process easier to understand",
+      "To suggest the internet is slow",
+      "To criticize the postal system",
+      "To describe a hobby"
+     ],
+     "answer": 0,
+     "explain": "Función de la analogía: explicar un proceso abstracto."
+    },
+    {
+     "id": "d40-l3",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What allows the receiver to reassemble the message?",
+     "options": [
+      "Sequence numbers on each packet",
+      "The color of the postcards",
+      "The sender's signature",
+      "A single route"
+     ],
+     "answer": 0,
+     "explain": "Cada paquete lleva un número de secuencia."
+    },
+    {
+     "id": "d40-l4",
+     "type": "mcq",
+     "qtype": "speaker-purpose",
+     "q": "Listen again. Why does the professor say this?",
+     "options": [
+      "To point out a limitation of the analogy",
+      "To end the talk",
+      "To introduce a new topic",
+      "To praise the postal service"
+     ],
+     "answer": 0,
+     "explain": "«Now, the analogy has limits» introduce una limitación.",
+     "audio": {
+      "file": "audio/d40-r1.mp3",
+      "segments": [
+       {
+        "voice": "am_eric",
+        "text": "Now, the analogy has limits. Postcards can get lost for days, while network packets are usually resent within milliseconds."
+       }
+      ]
+     }
+    },
+    {
+     "id": "d40-l5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about the internet from the talk?",
+     "options": [
+      "It keeps working when one route fails",
+      "It never loses data",
+      "It uses only one route",
+      "It is slower than the postal system"
+     ],
+     "answer": 0,
+     "explain": "Los paquetes buscan otra ruta."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d40-q1",
+   "type": "mcq",
+   "qtype": "speaker-purpose",
+   "q": "Why do professors use analogies?",
+   "options": [
+    "To explain an unfamiliar idea with a familiar one",
+    "To avoid explaining",
+    "To entertain only",
+    "To change topic"
+   ],
+   "answer": 0,
+   "explain": "La analogía conecta lo nuevo con lo conocido."
+  },
+  {
+   "id": "d40-q2",
+   "type": "mcq",
+   "qtype": "function",
+   "q": "\"The analogy has limits\" means",
+   "options": [
+    "the comparison does not fit perfectly",
+    "the analogy is perfect",
+    "the topic is ending",
+    "the professor is confused"
+   ],
+   "answer": 0,
+   "explain": "Señala dónde falla la comparación."
+  },
+  {
+   "id": "d40-q3",
+   "type": "mcq",
+   "qtype": "note-taking",
+   "q": "Best way to note an analogy:",
+   "options": [
+    "A = B (postcards = packets) + limit",
+    "every word",
+    "only the postal system",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "Anota la equivalencia y su límite."
+  }
+ ]
+}

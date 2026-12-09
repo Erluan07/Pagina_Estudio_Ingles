@@ -1,0 +1,820 @@
+{
+ "title": "Mini-simulacro 4",
+ "day": 49,
+ "intro": "Proporciones cercanas al blueprint 2026 (≈ 45 %): 10 huecos de Complete the Words, un set de Daily Life, un pasaje, 6 respuestas cortas, conversación, anuncio y charla, 5 Build a Sentence, email, discusión, 7 Listen and Repeat y 2 entrevistas.",
+ "sections": [
+  {
+   "skill": "reading",
+   "title": "Reading",
+   "minutes": 10,
+   "what": "Complete the Words (10) + Daily Life + pasaje",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d49-r-b1",
+     "title": "Complete the Words",
+     "items": [
+      {
+       "id": "mk-d49-r-cw",
+       "type": "cloze",
+       "qtype": "complete-words",
+       "q": "Completa las palabras (escribe solo las letras que faltan).",
+       "text": "{{Archi|tects}} {{increa|singly}} design {{build|ings}} that adapt to their environment instead of resisting it. Features such as {{adjus|table}} shading, natural {{ventil|ation}}, and green roofs reduce the energy {{requ|ired}} for heating and {{cool|ing}}. Although these solutions often cost more {{initi|ally}}, they generally lower {{opera|ting}} expenses over the lifetime of the {{struc|ture}}.",
+       "explain": ""
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "subtype": "daily",
+     "id": "mk-d49-r-b2",
+     "title": "Read in Daily Life",
+     "passage": "Subject: Examination room rules\n\nDear students,\n\nFor the January examination period, please note the following. Arrive at least 20 minutes before the start time. Mobile phones must be switched off and placed in your bag, which should be left at the front of the room. Only a transparent water bottle is allowed on the desk. Students arriving more than 30 minutes late will not be admitted. If you need a special accommodation, such as extra time, you must have submitted your documentation by December 15.",
+     "items": [
+      {
+       "id": "mk-d49-r-1",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "How early should students arrive?",
+       "options": [
+        "At least 20 minutes before",
+        "At the start time",
+        "Up to 30 minutes late",
+        "One hour before"
+       ],
+       "answer": 0,
+       "explain": "Al menos 20 minutos antes."
+      },
+      {
+       "id": "mk-d49-r-2",
+       "type": "mcq",
+       "qtype": "condition",
+       "q": "Which item is allowed on the desk?",
+       "options": [
+        "A transparent water bottle",
+        "A mobile phone",
+        "A bag",
+        "A notebook"
+       ],
+       "answer": 0,
+       "explain": "Solo una botella transparente."
+      },
+      {
+       "id": "mk-d49-r-3",
+       "type": "mcq",
+       "qtype": "condition",
+       "q": "Who needed to submit documentation by December 15?",
+       "options": [
+        "Students requesting special accommodation",
+        "All students",
+        "Late students",
+        "Students with phones"
+       ],
+       "answer": 0,
+       "explain": "Adaptaciones como tiempo extra."
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "id": "mk-d49-r-b3",
+     "title": "Read an Academic Passage",
+     "passage": "Cities have long been shaped by the technologies of transport. Before the automobile, most residents walked, so urban areas were compact, with homes, shops and workplaces mixed together. The spread of cars after the 1920s allowed people to live far from where they worked, encouraging suburban growth and separating land uses.\n\nToday, many planners are trying to reverse that pattern. The \"fifteen-minute city\" concept aims to ensure that essential services, such as schools, groceries and clinics, can be reached within a quarter of an hour on foot or by bicycle. Proponents argue that this reduces emissions and strengthens local communities. Critics counter that the idea oversimplifies how people actually use cities, since many jobs and cultural venues are concentrated in particular districts.",
+     "items": [
+      {
+       "id": "mk-d49-r-4",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How transport technology shaped cities and a modern attempt to change that pattern",
+        "The history of automobiles",
+        "Why suburbs are bad",
+        "How to ride bicycles"
+       ],
+       "answer": 0,
+       "explain": "Transporte → forma de la ciudad → ciudad de 15 minutos."
+      },
+      {
+       "id": "mk-d49-r-5",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What did cars allow people to do?",
+       "options": [
+        "Live far from their workplaces",
+        "Work at home",
+        "Walk more",
+        "Avoid taxes"
+       ],
+       "answer": 0,
+       "explain": "Vivir lejos del trabajo."
+      },
+      {
+       "id": "mk-d49-r-6",
+       "type": "mcq",
+       "qtype": "vocab",
+       "q": "\"oversimplifies\" is closest in meaning to",
+       "options": [
+        "makes seem simpler than it is",
+        "explains clearly",
+        "improves",
+        "criticizes"
+       ],
+       "answer": 0,
+       "explain": "Simplifica en exceso."
+      },
+      {
+       "id": "mk-d49-r-7",
+       "type": "mcq",
+       "qtype": "purpose",
+       "q": "Why does the author mention critics?",
+       "options": [
+        "To present a counterargument to the concept",
+        "To praise the concept",
+        "To define it",
+        "To describe suburbs"
+       ],
+       "answer": 0,
+       "explain": "Presenta una objeción."
+      },
+      {
+       "id": "mk-d49-r-8",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What can be inferred about the fifteen-minute city?",
+       "options": [
+        "Its success depends on how people actually use cities",
+        "It has been fully adopted",
+        "It increases emissions",
+        "It was invented before cars"
+       ],
+       "answer": 0,
+       "explain": "Las críticas apuntan al uso real de la ciudad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "listening",
+   "title": "Listening",
+   "minutes": 12,
+   "what": "6 respuestas cortas, conversación, anuncio y charla",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d49-l-b1",
+     "title": "Listen and Choose a Response",
+     "items": [
+      {
+       "id": "mk-d49-l-c1",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Have you thought about asking your supervisor for guidance on priorities?",
+        "Reports are final.",
+        "Time is a clock.",
+        "Enough is plenty."
+       ],
+       "answer": 0,
+       "explain": "Preocupación → sugerencia.",
+       "audio": {
+        "file": "audio/mk-d49-l-c1.mp3",
+        "segments": [
+         {
+          "voice": "af_heart",
+          "text": "I'm worried I won't have enough time to finish the final report."
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d49-l-c2",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Books are carried by trains.",
+        "Not at all. Lead the way.",
+        "Mind is in the head.",
+        "The library is quiet."
+       ],
+       "answer": 1,
+       "explain": "Petición cortés → aceptar.",
+       "audio": {
+        "file": "audio/mk-d49-l-c2.mp3",
+        "segments": [
+         {
+          "voice": "bm_daniel",
+          "text": "Would you mind helping me carry these books to the library?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d49-l-c3",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Books are open.",
+        "True is not false.",
+        "That's what the professor said in the last lecture, but check the syllabus.",
+        "Final is last."
+       ],
+       "answer": 2,
+       "explain": "Pide confirmación → dato con precaución.",
+       "audio": {
+        "file": "audio/mk-d49-l-c3.mp3",
+        "segments": [
+         {
+          "voice": "af_sarah",
+          "text": "Is it true that the final exam will be open-book?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d49-l-c4",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Lectures begin.",
+        "Beginnings are missed.",
+        "I like notes.",
+        "Mostly the introduction. I can share my notes if you like."
+       ],
+       "answer": 3,
+       "explain": "Pide resumen → ayuda.",
+       "audio": {
+        "file": "audio/mk-d49-l-c4.mp3",
+        "segments": [
+         {
+          "voice": "am_eric",
+          "text": "I missed the beginning of the lecture. What did I miss?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d49-l-c5",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Sure. I'll ask the receptionist to adjust it.",
+        "Freezing is a verb.",
+        "Heat is hot.",
+        "Rooms are rooms."
+       ],
+       "answer": 0,
+       "explain": "Queja → solución.",
+       "audio": {
+        "file": "audio/mk-d49-l-c5.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "This room feels freezing. Could we turn up the heating?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d49-l-c6",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Shops are open.",
+        "Yes, but there's a small minimum amount.",
+        "Cards are paper.",
+        "Payments are happy."
+       ],
+       "answer": 1,
+       "explain": "Pregunta práctica → dato con matiz.",
+       "audio": {
+        "file": "audio/mk-d49-l-c6.mp3",
+        "segments": [
+         {
+          "voice": "am_liam",
+          "text": "Do you happen to know whether the shop accepts card payments?"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d49-l-b2",
+     "title": "Conversación",
+     "audio": {
+      "file": "audio/mk-d49-conv.mp3",
+      "segments": [
+       {
+        "voice": "bf_isabella",
+        "who": "Student",
+        "text": "Professor Wells, I wanted to ask about my research proposal. You mentioned my sample size might be too small."
+       },
+       {
+        "voice": "am_eric",
+        "who": "Professor",
+        "text": "Yes. Thirty participants may not be enough to detect a meaningful difference. Do you have access to a larger group?"
+       },
+       {
+        "voice": "bf_isabella",
+        "who": "Student",
+        "text": "I could recruit students from another department, but that would take time."
+       },
+       {
+        "voice": "am_eric",
+        "who": "Professor",
+        "text": "That's worthwhile. A stronger sample would make your conclusions more reliable. How long do you think you'd need?"
+       },
+       {
+        "voice": "bf_isabella",
+        "who": "Student",
+        "text": "Probably three weeks. Is that acceptable for the deadline?"
+       },
+       {
+        "voice": "am_eric",
+        "who": "Professor",
+        "text": "I can extend the deadline by one week, but not more. Send me your recruitment plan by Friday."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d49-l-1",
+       "type": "mcq",
+       "qtype": "speaker-purpose",
+       "q": "Why does the student visit the professor?",
+       "options": [
+        "To discuss a concern about her research proposal",
+        "To ask for a grade",
+        "To change courses",
+        "To borrow equipment"
+       ],
+       "answer": 0,
+       "explain": "Tamaño de muestra."
+      },
+      {
+       "id": "mk-d49-l-2",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What does the professor say about thirty participants?",
+       "options": [
+        "It may not be enough",
+        "It is perfect",
+        "It is too many",
+        "It is unnecessary"
+       ],
+       "answer": 0,
+       "explain": "Puede no ser suficiente."
+      },
+      {
+       "id": "mk-d49-l-3",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "How long does the student need to recruit more participants?",
+       "options": [
+        "About three weeks",
+        "One week",
+        "Two days",
+        "Two months"
+       ],
+       "answer": 0,
+       "explain": "Tres semanas."
+      },
+      {
+       "id": "mk-d49-l-4",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What will the professor do?",
+       "options": [
+        "Extend the deadline by one week",
+        "Cancel the deadline",
+        "Recruit participants",
+        "Reject the proposal"
+       ],
+       "answer": 0,
+       "explain": "Una semana de prórroga."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d49-l-b3",
+     "title": "Anuncio",
+     "audio": {
+      "file": "audio/mk-d49-ann.mp3",
+      "segments": [
+       {
+        "voice": "af_river",
+        "text": "Good morning, everyone. A few points before today's session. The deadline for submitting your poster abstracts has been extended to next Wednesday, so you have a few more days. Please remember that each abstract must not exceed two hundred words. The poster session itself will take place in the main hall on the twelfth, and you will need to arrive an hour early to set up your display. Finally, volunteers are still needed to help guide visitors."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d49-l-5",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What has changed about the abstract deadline?",
+       "options": [
+        "It has been extended",
+        "It has been moved earlier",
+        "It has been cancelled",
+        "Nothing"
+       ],
+       "answer": 0,
+       "explain": "Prorrogado hasta el miércoles."
+      },
+      {
+       "id": "mk-d49-l-6",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What is the word limit for abstracts?",
+       "options": [
+        "Two hundred words",
+        "One hundred words",
+        "Five hundred words",
+        "No limit"
+       ],
+       "answer": 0,
+       "explain": "200 palabras."
+      },
+      {
+       "id": "mk-d49-l-7",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Why should presenters arrive an hour early?",
+       "options": [
+        "To set up their displays",
+        "To meet visitors",
+        "To submit abstracts",
+        "To register as volunteers"
+       ],
+       "answer": 0,
+       "explain": "Para montar el póster."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d49-l-b4",
+     "title": "Charla académica",
+     "audio": {
+      "file": "audio/mk-d49-talk.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "Why do some languages seem harder to learn than others? Linguists point out that difficulty depends heavily on the learner's native language. A Spanish speaker, for example, finds Italian easier than Japanese, because Spanish and Italian share vocabulary and grammar."
+       },
+       {
+        "voice": "af_kore",
+        "text": "The Foreign Service Institute in the United States groups languages by the number of hours English speakers typically need to reach professional proficiency. Languages such as Dutch or Spanish require around six hundred hours, whereas Mandarin or Arabic need more than two thousand."
+       },
+       {
+        "voice": "af_kore",
+        "text": "But motivation and exposure matter just as much. A learner who practices daily and uses the language for real purposes, such as work or friendships, will progress faster than one who studies passively, regardless of the language's difficulty."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d49-l-8",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What is the main point of the talk?",
+       "options": [
+        "Language difficulty depends on the learner's background and also on motivation and exposure",
+        "All languages are equally hard",
+        "Japanese is the easiest",
+        "Grammar is unimportant"
+       ],
+       "answer": 0,
+       "explain": "Factores de dificultad."
+      },
+      {
+       "id": "mk-d49-l-9",
+       "type": "mcq",
+       "qtype": "organization",
+       "q": "Why does the professor mention Spanish and Italian?",
+       "options": [
+        "To illustrate how a shared origin makes learning easier",
+        "To compare two cities",
+        "To define proficiency",
+        "To criticize Japanese"
+       ],
+       "answer": 0,
+       "explain": "Ejemplo de lenguas cercanas."
+      },
+      {
+       "id": "mk-d49-l-10",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "According to the talk, which languages need more than two thousand hours for English speakers?",
+       "options": [
+        "Mandarin and Arabic",
+        "Dutch and Spanish",
+        "Italian and French",
+        "German and Danish"
+       ],
+       "answer": 0,
+       "explain": "Mandarín y árabe."
+      },
+      {
+       "id": "mk-d49-l-11",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What would the professor most likely advise a learner?",
+       "options": [
+        "Practice daily and use the language for real purposes",
+        "Study only grammar",
+        "Avoid difficult languages",
+        "Wait to feel ready"
+       ],
+       "answer": 0,
+       "explain": "Mensaje final."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "writing",
+   "title": "Writing",
+   "minutes": 14,
+   "what": "5 Build a Sentence + email + discusión",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d49-w-b1",
+     "title": "Build a Sentence",
+     "items": [
+      {
+       "id": "mk-d49-w-1",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What does the new regulation require?",
+       "words": [
+        "identification.",
+        "submit",
+        "requires",
+        "valid",
+        "a",
+        "applicants",
+        "all",
+        "that",
+        "It"
+       ],
+       "answer": "It requires that all applicants submit a valid identification.",
+       "explain": "requires that + sujeto + base."
+      },
+      {
+       "id": "mk-d49-w-2",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Why did you choose this topic?",
+       "words": [
+        "was",
+        "because",
+        "it",
+        "technology",
+        "I",
+        "sustainability.",
+        "it",
+        "drawn",
+        "and",
+        "to",
+        "combines"
+       ],
+       "answer": "I was drawn to it because it combines technology and sustainability.",
+       "explain": "be drawn to + because."
+      },
+      {
+       "id": "mk-d49-w-3",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What is the biggest obstacle for the team?",
+       "words": [
+        "reduced.",
+        "budget",
+        "been",
+        "that",
+        "main",
+        "has",
+        "The",
+        "is",
+        "obstacle",
+        "the"
+       ],
+       "answer": "The main obstacle is that the budget has been reduced.",
+       "explain": "is that + cláusula."
+      },
+      {
+       "id": "mk-d49-w-4",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "How can we improve the results?",
+       "words": [
+        "repeat",
+        "collect",
+        "We",
+        "could",
+        "data",
+        "and",
+        "the",
+        "more",
+        "analysis."
+       ],
+       "answer": "We could collect more data and repeat the analysis.",
+       "explain": "could + dos verbos coordinados."
+      },
+      {
+       "id": "mk-d49-w-5",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Who is responsible for the final report?",
+       "words": [
+        "in",
+        "who",
+        "responsible.",
+        "writing,",
+        "has",
+        "team",
+        "experience",
+        "The",
+        "leader,",
+        "is"
+       ],
+       "answer": "The team leader, who has experience in writing, is responsible.",
+       "explain": "Relativa explicativa con comas."
+      }
+     ]
+    },
+    {
+     "kind": "writing",
+     "task": "email",
+     "id": "mk-d49-w-email",
+     "title": "Write an Email",
+     "minutes": 7,
+     "minWords": 90,
+     "prompt": "**Situation.** You are a teaching assistant. Several students asked whether the exam review session can be recorded because they cannot attend.\n\n**Write an email to your professor, Dr. Hale.** In your email:\n- Explain the students' request.\n- Give one reason why recording would be helpful.\n- Suggest how the recording could be shared.",
+     "checklist": [
+      "Expliqué la petición",
+      "Razón clara",
+      "Propuesta de compartir",
+      "Tono profesional"
+     ],
+     "model": "Dear Dr. Hale,\n\nSeveral students have asked whether the exam review session on Friday could be recorded, since they will not be able to attend in person.\n\nI believe recording would be helpful because some students work on Fridays, and the session will cover the most challenging topics. A recording would allow them to review the material at their own pace.\n\nWe could upload the file to the course page, accessible only to enrolled students, so that it remains private. I would be happy to handle the technical details.\n\nThank you for considering this request.\n\nBest regards,\nDaniel Ruiz"
+    },
+    {
+     "kind": "writing",
+     "task": "discussion",
+     "id": "mk-d49-w-disc",
+     "title": "Write for an Academic Discussion",
+     "minutes": 10,
+     "minWords": 110,
+     "prompt": "**Professor Lin:** Some cities encourage remote work to reduce commuting and pollution. Do you think governments should support remote work?\n\n**Paula:** Yes. Fewer commuters mean less traffic and cleaner air, and workers gain time.\n\n**Victor:** I disagree. Remote work isolates people and weakens team collaboration.\n\n**Write a response** (≥ 110 words) with an opinion, a concession and a counterargument.",
+     "checklist": [
+      "Postura",
+      "Concesión",
+      "Contraargumento",
+      "Ejemplo",
+      "Referencia a Paula o Victor"
+     ],
+     "model": "I think governments should support remote work, as long as it is optional. Paula is right that fewer commuters mean less traffic and lower emissions. In Utrecht, for instance, a pilot program for home-based work reduced rush-hour congestion measurably.\n\nAdmittedly, Victor raises a valid concern about isolation. Nevertheless, this risk can be addressed through hybrid schedules, in which employees meet in person two days a week, and through virtual team activities.\n\nOverall, a flexible policy would capture the environmental benefits without sacrificing collaboration."
+    }
+   ]
+  },
+  {
+   "skill": "speaking",
+   "title": "Speaking",
+   "minutes": 6,
+   "what": "7 Listen and Repeat + 2 preguntas",
+   "blocks": [
+    {
+     "kind": "speaking",
+     "task": "repeat",
+     "id": "mk-d49-s-repeat",
+     "title": "Listen and Repeat (7)",
+     "items": [
+      {
+       "text": "Please keep all personal belongings with you at all times.",
+       "audio": {
+        "file": "audio/mk-d49-r1.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "Please keep all personal belongings with you at all times."
+         }
+        ]
+       },
+       "seconds": 11
+      },
+      {
+       "text": "The workshop will be held in the conference room on Thursday.",
+       "audio": {
+        "file": "audio/mk-d49-r2.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "The workshop will be held in the conference room on Thursday."
+         }
+        ]
+       },
+       "seconds": 11
+      },
+      {
+       "text": "Candidates must bring two forms of identification to the interview.",
+       "audio": {
+        "file": "audio/mk-d49-r3.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "Candidates must bring two forms of identification to the interview."
+         }
+        ]
+       },
+       "seconds": 11
+      },
+      {
+       "text": "The university library offers extended opening hours during the examination period.",
+       "audio": {
+        "file": "audio/mk-d49-r4.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "The university library offers extended opening hours during the examination period."
+         }
+        ]
+       },
+       "seconds": 11
+      },
+      {
+       "text": "Although the application deadline has passed, a limited number of late submissions will be accepted.",
+       "audio": {
+        "file": "audio/mk-d49-r5.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "Although the application deadline has passed, a limited number of late submissions will be accepted."
+         }
+        ]
+       },
+       "seconds": 13
+      },
+      {
+       "text": "The research group is currently looking for volunteers who are fluent in both English and Dutch.",
+       "audio": {
+        "file": "audio/mk-d49-r6.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "The research group is currently looking for volunteers who are fluent in both English and Dutch."
+         }
+        ]
+       },
+       "seconds": 13
+      },
+      {
+       "text": "Because of the growing demand for sustainable solutions, the engineering department has introduced a new interdisciplinary course.",
+       "audio": {
+        "file": "audio/mk-d49-r7.mp3",
+        "segments": [
+         {
+          "voice": "bm_fable",
+          "text": "Because of the growing demand for sustainable solutions, the engineering department has introduced a new interdisciplinary course."
+         }
+        ]
+       },
+       "seconds": 13
+      }
+     ]
+    },
+    {
+     "kind": "speaking",
+     "task": "interview",
+     "id": "mk-d49-s-interview",
+     "title": "Take an Interview",
+     "seconds": 45,
+     "prep": 0,
+     "questions": [
+      {
+       "q": "What do you think makes a good learning environment?",
+       "model": "I think a good learning environment is quiet, well organized and supportive. Students concentrate better when they feel respected. For example, my best course had small groups and an instructor who encouraged questions, and I learned far more there than in large lectures."
+      },
+      {
+       "q": "Would you rather work for a large company or a small start-up? Why?",
+       "model": "I would rather work for a small start-up at first, because you can take on more responsibility and learn quickly. For instance, a friend joined a start-up and managed a whole project in her first year. Later, I might prefer a large company for stability."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -15,6 +15,8 @@ Web estática (HTML + CSS + JS sin dependencias) para preparar el **TOEFL iBT** 
 | **Speaking**: grabación local con `MediaRecorder` (temporizador, reproducción; no se sube nada) | en cada tarea de Speaking |
 | **Writing**: temporizador, contador de palabras, análisis automático, respuesta modelo, rúbrica de autoevaluación | en cada tarea de Writing |
 | **Progreso**: racha, minutos, % del plan, banda por habilidad en el tiempo, precisión por tipo de pregunta, palabras aprendidas, proyección frente a dos metas editables (objetivo sep-2027 y mínimo feb-2027) | `#/progreso` |
+| **Pronunciación del vocabulario**: IPA + audio de cada palabra (tarjetas del día y del repaso) y botón para oír la frase de ejemplo | `#/repaso`, calentamiento de cada día |
+| **Revisión con IA (opcional)**: genera un prompt para pegar en ChatGPT/Claude/Gemini con tu texto (o la transcripción de lo que dijiste), guarda su respuesta y, si indicas su nota, la suma a tu progreso | bloques de Writing y Speaking |
 | **Banco de errores** y **repaso espaciado** (Leitner 1-2-4-8-16-32-64 días) de vocabulario y preguntas falladas | `#/repaso` |
 | **Hoy**: muestra qué toca hoy, días atrasados para recuperar, repasos pendientes | `#/hoy` |
 | **Sobre el examen**: formato 2026, escala 1-6, requisito de Twente, con fecha de consulta y qué no se pudo verificar | `#/examen` |
@@ -44,7 +46,7 @@ data/
   mocks/dNN.json      # simulacros asociados a días del plan
   videos.json, resources.json, prompts.json, exam.md
 audio/                # mp3 generados + manifest.json
-tools/                # build_plan.mjs, generate_audio.py, setup_tts.sh, validate_content.mjs
+tools/                # build_plan.mjs, generate_audio.py, generate_pron.py, setup_tts.sh, validate_content.mjs
 tests/smoke.mjs       # prueba de humo con Playwright
 .github/workflows/pages.yml
 ```
@@ -77,7 +79,7 @@ python3 tools/generate_audio.py  # genera los mp3 que falten
 node tools/validate_content.mjs  # valida ids, respuestas, audios, lecciones, videos
 ```
 
-Los días sin JSON se muestran como **esqueleto** (hoy: días 36-75): tema + sesión guiada con material del banco general (`prompts.json`, `resources.json`).
+Los días sin JSON se muestran como **esqueleto** (hoy: días 50-75): tema + sesión guiada con material del banco general (`prompts.json`, `resources.json`).
 
 ## Audio (TTS local gratuito)
 
@@ -87,6 +89,7 @@ Los mp3 se generan con **Kokoro-82M** (Apache-2.0) vía `kokoro-onnx`, sin servi
 pip install kokoro-onnx soundfile numpy        # ffmpeg también debe estar instalado
 tools/setup_tts.sh                             # descarga el modelo (npm pack, sin ejecutar scripts) y verifica su sha256
 python3 tools/generate_audio.py                # genera solo lo que cambió
+python3 tools/generate_pron.py                 # IPA + audio de cada palabra de vocabulario (data/pron.json, audio/pron/)
 ```
 
 `edge-tts` se probó primero pero no es viable en el entorno de desarrollo (sin acceso a los servidores de Microsoft). Si un mp3 no carga, el reproductor usa la **Web Speech API** del navegador como respaldo.

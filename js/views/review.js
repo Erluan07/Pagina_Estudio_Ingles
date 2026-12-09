@@ -4,6 +4,7 @@ import * as store from '../store.js';
 import { schedule, isDue, isLearned } from '../srs.js';
 import { createQuestionSet, QTYPE_ES } from '../quiz.js';
 import { createPlayer } from '../audio.js';
+import { loadPron, pronControls } from '../pron.js';
 
 function tabs(active, skill) {
   const t = [['vocab', 'Vocabulario'], ['errores', 'Preguntas falladas'], ['banco', 'Banco de errores']];
@@ -11,6 +12,7 @@ function tabs(active, skill) {
 }
 
 export async function viewReview(_p, q) {
+  await loadPron();
   const tab = q.get('tab') || 'vocab';
   const skill = q.get('skill') || '';
   const root = h('div', null, h('h1', null, 'Repaso'), tabs(tab, skill));
@@ -41,7 +43,8 @@ function vocabReview() {
     const back = h('div', { hidden: true }, h('p', null, c.def), h('p', null, h('strong', null, 'ES: '), c.es), h('p', { class: 'muted' }, h('em', null, c.ex)));
     const grade = h('div', { class: 'btn-row', hidden: true, style: 'justify-content:center' }, [['again', 'Otra vez'], ['hard', 'Difícil'], ['good', 'Bien'], ['easy', 'Fácil']].map(([g, l]) => h('button', { class: 'btn ' + (g === 'good' ? '' : 'btn-secondary'), type: 'button', onclick: () => { store.update((st) => schedule(st.vocab[c.w], g, today())); i++; next(); } }, l)));
     const rev = h('button', { class: 'btn', type: 'button', onclick: () => { back.hidden = false; grade.hidden = false; rev.hidden = true; } }, 'Mostrar significado');
-    area.replaceChildren(h('div', { class: 'flash' }, h('div', { class: 'word' }, c.w), h('div', { class: 'muted' }, c.pos), back), h('div', { class: 'btn-row', style: 'justify-content:center' }, rev), grade);
+    const pc = pronControls(c);
+    area.replaceChildren(h('div', { class: 'flash' }, h('div', { class: 'word' }, c.w), pc.ipa, h('div', { class: 'muted' }, c.pos), back), h('div', { class: 'btn-row', style: 'justify-content:center' }, ...pc.buttons, rev), grade);
     rev.focus();
   };
   next();

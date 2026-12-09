@@ -1,0 +1,171 @@
+{
+ "n": 38,
+ "objectives": [
+  "Sustituir palabras vagas por vocabulario académico preciso.",
+  "Mantener concesión + contraargumento con vocabulario variado.",
+  "Escribir 110+ palabras en 12 minutos."
+ ],
+ "vocab": {
+  "theme": "Vocabulario preciso para argumentar",
+  "words": [
+   [
+    "accessible",
+    "adj",
+    "easy to reach or use",
+    "accesible",
+    "Museums should be accessible to all."
+   ],
+   [
+    "inclusive",
+    "adj",
+    "including everyone",
+    "inclusivo",
+    "An inclusive policy."
+   ],
+   [
+    "funding",
+    "noun",
+    "money provided for a purpose",
+    "financiación",
+    "Stable funding is essential."
+   ],
+   [
+    "preservation",
+    "noun",
+    "keeping something safe",
+    "conservación",
+    "Preservation of art is costly."
+   ],
+   [
+    "revenue",
+    "noun",
+    "income",
+    "ingresos",
+    "Shops generate revenue."
+   ],
+   [
+    "subsidize",
+    "verb",
+    "to support with public money",
+    "subvencionar",
+    "Governments subsidize museums."
+   ],
+   [
+    "substantial",
+    "adj",
+    "large in amount",
+    "considerable",
+    "A substantial increase."
+   ],
+   [
+    "legitimate",
+    "adj",
+    "reasonable",
+    "legítimo",
+    "A legitimate concern."
+   ],
+   [
+    "beneficial",
+    "adj",
+    "having a good effect",
+    "beneficioso",
+    "Beneficial for students."
+   ],
+   [
+    "detrimental",
+    "adj",
+    "causing harm",
+    "perjudicial",
+    "Detrimental to health."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d38.md",
+ "videos": {
+  "ids": [
+   "w-discussion"
+  ],
+  "search": "TOEFL Academic Discussion vocabulary precise high score"
+ },
+ "practice": [
+  {
+   "kind": "writing",
+   "task": "discussion",
+   "id": "d38-p1",
+   "title": "Academic Discussion: ¿museos gratuitos?",
+   "minutes": 12,
+   "minWords": 110,
+   "prompt": "**Professor Rivera:** Many museums charge admission fees, while others are free. Should public museums be free for everyone? Give your reasons.\n\n**Hana:** Yes. Culture should be accessible to all, and free entry attracts more visitors, including students and families.\n\n**Marcus:** I disagree. Museums need money to preserve their collections, and a small fee is reasonable for those who can pay.\n\n**Write a response** (≥ 110 words). Use **precise vocabulary**: replace vague words such as *good, bad, thing, a lot* with specific academic words.",
+   "vocab": "- *accessible · inclusive · funding · preservation · revenue · subsidize · admission fee · cultural heritage*\n- *beneficial / detrimental · substantial · a significant proportion · it is essential that…*\n- Evita: *good → beneficial, bad → detrimental, a lot of → a substantial amount of, thing → factor/aspect*.",
+   "template": "1. **Postura precisa**: *I believe public museums should be free, although funding must be secured.*\n2. **Razón + ejemplo** con vocabulario específico\n3. **Concesión**: *Admittedly, Marcus is right that preservation is costly.*\n4. **Solución**: *Nevertheless, this can be addressed by…*",
+   "checklist": [
+    "Reemplacé good/bad/thing/a lot por palabras precisas",
+    "Postura clara",
+    "Concesión y contraargumento",
+    "Un ejemplo concreto",
+    "Mencioné a Hana o Marcus",
+    "Revisé artículos y concordancia"
+   ],
+   "model": "I believe public museums should be free, provided that governments guarantee stable funding. Hana is right that free admission makes culture accessible to a broader audience. For instance, when the United Kingdom abolished entrance fees to national museums, visits rose substantially, particularly among young people.\n\nAdmittedly, Marcus raises a legitimate concern: preserving collections is expensive. Nevertheless, this can be addressed through public subsidies, voluntary donations and revenue from shops and special exhibitions rather than from general admission.\n\nIn short, removing fees promotes inclusion without necessarily compromising the preservation of cultural heritage.",
+   "modelNotes": "**Vocabulario preciso del modelo:** *accessible, substantial, legitimate, subsidies, revenue, inclusion, compromising, cultural heritage*. Compara con tus palabras genéricas."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d38-q1",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "Which word is the most precise replacement for \"a lot of\" in \"a lot of visitors\"?",
+   "options": [
+    "a substantial number of",
+    "many many",
+    "some",
+    "much of"
+   ],
+   "answer": 0,
+   "explain": "a substantial number of + plural contable."
+  },
+  {
+   "id": "d38-q2",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "\"Free admission is good for students.\" Which is more precise?",
+   "options": [
+    "Free admission is beneficial for students because it removes a financial barrier.",
+    "Free admission is nice.",
+    "Free admission is a good thing.",
+    "Free admission is OK."
+   ],
+   "answer": 0,
+   "explain": "Adjetivo preciso + razón."
+  },
+  {
+   "id": "d38-q3",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "\"Subsidize\" means",
+   "options": [
+    "to support financially",
+    "to remove",
+    "to measure",
+    "to criticize"
+   ],
+   "answer": 0,
+   "explain": "Apoyar económicamente."
+  },
+  {
+   "id": "d38-q4",
+   "type": "mcq",
+   "qtype": "grammar",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "It is essential that museums remain affordable.",
+    "It is essential that museums remains affordable.",
+    "It is essential museums to remain affordable.",
+    "It essential that museums remain affordable."
+   ],
+   "answer": 0,
+   "explain": "It is essential that + sujeto + verbo base (subjuntivo)."
+  }
+ ]
+}

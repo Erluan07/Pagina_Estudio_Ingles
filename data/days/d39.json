@@ -1,0 +1,212 @@
+{
+ "n": 39,
+ "objectives": [
+  "Reducir muletillas y silencios largos.",
+  "Usar frases puente para recuperar el hilo.",
+  "Mantener un ritmo constante durante 45 s."
+ ],
+ "vocab": {
+  "theme": "Frases puente y conectores orales",
+  "words": [
+   [
+    "what I mean is",
+    "phrase",
+    "used to clarify an idea",
+    "lo que quiero decir es",
+    "What I mean is, it saves time."
+   ],
+   [
+    "in other words",
+    "phrase",
+    "used to restate simply",
+    "en otras palabras",
+    "In other words, it works."
+   ],
+   [
+    "to be more precise",
+    "phrase",
+    "used to correct or specify",
+    "para ser más preciso",
+    "To be more precise, it took two weeks."
+   ],
+   [
+    "as a matter of fact",
+    "phrase",
+    "used to add surprising truth",
+    "de hecho",
+    "As a matter of fact, I agree."
+   ],
+   [
+    "on top of that",
+    "phrase",
+    "used to add another point",
+    "además de eso",
+    "On top of that, it is cheaper."
+   ],
+   [
+    "that being said",
+    "phrase",
+    "used to introduce a contrast",
+    "dicho esto",
+    "That being said, I disagree."
+   ],
+   [
+    "for the most part",
+    "phrase",
+    "mostly",
+    "en su mayor parte",
+    "For the most part, it works."
+   ],
+   [
+    "all things considered",
+    "phrase",
+    "after thinking about everything",
+    "bien mirado",
+    "All things considered, it was worth it."
+   ],
+   [
+    "so to speak",
+    "phrase",
+    "used to soften a figurative expression",
+    "por así decirlo",
+    "It is, so to speak, a safety net."
+   ],
+   [
+    "long story short",
+    "phrase",
+    "used to summarize quickly",
+    "resumiendo",
+    "Long story short, we won."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d39.md",
+ "videos": {
+  "ids": [
+   "s-interview",
+   "s-interview-guide"
+  ],
+  "search": "TOEFL speaking fluency reduce fillers"
+ },
+ "practice": [
+  {
+   "kind": "speaking",
+   "task": "interview",
+   "id": "d39-p1",
+   "title": "Take an Interview IV: fluidez",
+   "minutes": 25,
+   "seconds": 45,
+   "prep": 0,
+   "intro": "Objetivo de hoy: **cero silencios largos y máximo una muletilla**. Si te quedas sin palabras, usa un conector de transición (*What I mean is…, Let me put it another way…*) y sigue.",
+   "questions": [
+    {
+     "q": "What do you do when you do not understand something in class?",
+     "audio": {
+      "file": "audio/d39-q1.mp3",
+      "segments": [
+       {
+        "voice": "bm_daniel",
+        "text": "What do you do when you do not understand something in class?"
+       }
+      ]
+     },
+     "model": "I usually write down my question and try to find the answer myself first. If I still cannot understand it, I ask the instructor after class. For example, last semester I did not understand a statistics concept, so I watched a short video and then met my professor, and that solved it.",
+     "hint": "Si dudas: pausa corta + conector; nunca «eeeh…» largo."
+    },
+    {
+     "q": "Do you think it is important for students to learn skills outside their field of study? Why?",
+     "audio": {
+      "file": "audio/d39-q2.mp3",
+      "segments": [
+       {
+        "voice": "bm_daniel",
+        "text": "Do you think it is important for students to learn skills outside their field of study? Why?"
+       }
+      ]
+     },
+     "model": "Yes, because most careers require more than one skill. For instance, an engineer who can write clearly and present ideas is far more effective. That is why I joined a debate club alongside my engineering courses.",
+     "hint": "Si dudas: pausa corta + conector; nunca «eeeh…» largo."
+    },
+    {
+     "q": "Describe a book, film or documentary that changed the way you think.",
+     "audio": {
+      "file": "audio/d39-q3.mp3",
+      "segments": [
+       {
+        "voice": "bm_daniel",
+        "text": "Describe a book, film or documentary that changed the way you think."
+       }
+      ]
+     },
+     "model": "A documentary about ocean plastic changed my view. I used to think recycling was enough, but the film showed that reducing consumption matters far more. Since then, I carry a reusable bottle and avoid single-use packaging.",
+     "hint": "Si dudas: pausa corta + conector; nunca «eeeh…» largo."
+    },
+    {
+     "q": "How would you spend a free weekend if you had no obligations?",
+     "audio": {
+      "file": "audio/d39-q4.mp3",
+      "segments": [
+       {
+        "voice": "bm_daniel",
+        "text": "How would you spend a free weekend if you had no obligations?"
+       }
+      ]
+     },
+     "model": "I would probably go hiking with friends, because being outdoors helps me clear my mind. In the evening I would cook something new. After a busy week, that combination of activity and rest is what I enjoy most.",
+     "hint": "Si dudas: pausa corta + conector; nunca «eeeh…» largo."
+    }
+   ],
+   "checklist": [
+    "Empecé a hablar en menos de 2 segundos",
+    "Usé un máximo de una muletilla (um/eh/like)",
+    "Cuando dudé, usé un conector de transición",
+    "Mi ritmo fue constante",
+    "Terminé con una frase de cierre"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d39-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "You lose your train of thought while speaking. The best move is to",
+   "options": [
+    "use a bridge phrase such as \"What I mean is…\" and continue",
+    "stay silent",
+    "start again from the beginning",
+    "apologize repeatedly"
+   ],
+   "answer": 0,
+   "explain": "Un puente retoma el hilo sin perder fluidez."
+  },
+  {
+   "id": "d39-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Which is a good short \"filler\" to gain thinking time?",
+   "options": [
+    "Well, let me think for a second.",
+    "Uhhhh... uhhhh... uhhhh...",
+    "Like, like, like.",
+    "You know, you know."
+   ],
+   "answer": 0,
+   "explain": "Breve, natural y formal."
+  },
+  {
+   "id": "d39-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Pauses are acceptable when they",
+   "options": [
+    "mark the end of an idea",
+    "last more than five seconds",
+    "happen in the middle of a word",
+    "replace the answer"
+   ],
+   "answer": 0,
+   "explain": "Las pausas cortas entre ideas suenan naturales."
+  }
+ ]
+}

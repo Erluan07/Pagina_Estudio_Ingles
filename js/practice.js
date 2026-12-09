@@ -6,6 +6,8 @@ import { createQuestionSet } from './quiz.js';
 import { createPlayer } from './audio.js';
 import { createRecorder } from './recorder.js';
 import { newEntry, schedule } from './srs.js';
+import { aiReviewPanel } from './aireview.js';
+import { pronControls, ipaOf } from './pron.js';
 
 const md = (src, cls = 'md') => h('div', { class: cls, html: renderMarkdown(src) });
 
@@ -20,11 +22,12 @@ function passageEl(b) {
 /** kind: 'questions' | 'reading' | 'listening' */
 export function questionsBlock(b, ctx) {
   const wrap = h('div');
+  const maxPlays = b.maxPlays ?? ctx.maxPlays;
   if (b.intro) wrap.append(md(b.intro));
   let player = null;
   if (b.passage) wrap.append(passageEl(b));
   if (b.audio) {
-    player = createPlayer(b.audio, { maxPlays: ctx.maxPlays });
+    player = createPlayer(b.audio, { maxPlays });
     wrap.append(player.el);
     if (b.noteTaking !== false) {
       const key = 'n:' + b.id;
@@ -36,7 +39,7 @@ export function questionsBlock(b, ctx) {
   }
   const qctx = { title: b.title, passage: b.passage, subtype: b.subtype, audio: b.audio };
   const qs = createQuestionSet(b.items, {
-    skill: b.skill || ctx.skill, day: ctx.day, kind: ctx.kind, ctx: qctx, maxPlays: ctx.maxPlays, fresh: ctx.fresh,
+    skill: b.skill || ctx.skill, day: ctx.day, kind: ctx.kind, ctx: qctx, maxPlays, fresh: ctx.fresh,
     onDone: (sum) => { if (player) player.reveal(); ctx.onDone && ctx.onDone(b.id, sum); },
   });
   wrap.append(qs.el);
@@ -137,7 +140,8 @@ export function writingBlock(b, ctx) {
         warn.length ? h('ul', null, warn.map((w) => h('li', null, w))) : h('p', { class: 'muted' }, 'Sin alertas automáticas. Esto no revisa gramática: usa la lista de verificación.')),
       b.checklist ? h('div', { class: 'card' }, h('h3', null, 'Lista de verificación'), h('ul', { class: 'checklist' }, b.checklist.map((c, i) => h('li', null, h('label', null, h('input', { type: 'checkbox', id: `${b.id}-c${i}` }), ' ', c))))) : null,
       b.model ? h('details', { class: 'reveal', open: true }, h('summary', null, 'Respuesta modelo (compara estructura, no copies frases)'), md(b.model, 'md'), b.modelNotes ? md(b.modelNotes) : null) : null,
-      h('div', { class: 'card' }, h('h3', null, 'Autoevaluación con rúbrica'), rubricForm(WRITING_RUBRIC, (scores, avg) => { saveEval(ctx, 'writing', b.id, scores, avg); ctx.onDone && ctx.onDone(b.id, { avg }); }, (store.get().answers['eval:' + b.id] || {}).ans)));
+      h('div', { class: 'card' }, h('h3', null, 'Autoevaluación con rúbrica'), rubricForm(WRITING_RUBRIC, (scores, avg) => { saveEval(ctx, 'writing', b.id, scores, avg); ctx.onDone && ctx.onDone(b.id, { avg }); }, (store.get().answers['eval:' + b.id] || {}).ans)),
+      h('div', { class: 'card' }, h('h3', null, 'Revisión de gramática con IA'), aiReviewPanel({ id: b.id, skill: 'writing', task: b.task || 'free', taskPrompt: b.prompt, minWords: b.minWords, getText: () => ta.value, ctx })));
   });
   wrap.append(h('div', { class: 'btn-row' }, startT, clock, count), ta, h('div', { class: 'btn-row' }, doneBtn), after);
   return wrap;
@@ -183,6 +187,7 @@ export function speakingBlock(b, ctx) {
   });
   if (b.checklist) wrap.append(h('div', { class: 'card' }, h('h3', null, 'Lista de verificación'), h('ul', { class: 'checklist' }, b.checklist.map((c, i) => h('li', null, h('label', null, h('input', { type: 'checkbox' }), ' ', c))))));
   wrap.append(h('div', { class: 'card' }, h('h3', null, 'Autoevaluación con rúbrica'), rubricForm(SPEAKING_RUBRIC, (scores, avg) => { saveEval(ctx, 'speaking', b.id, scores, avg); ctx.onDone && ctx.onDone(b.id, { avg }); }, (store.get().answers['eval:' + b.id] || {}).ans)));
+  wrap.append(h('div', { class: 'card' }, h('h3', null, 'Revisión de contenido y gramática con IA'), aiReviewPanel({ id: b.id, skill: 'speaking', task: b.task === 'free' ? 'free' : 'interview', taskPrompt: (b.questions || []).map((q, i) => `Question ${i + 1}: ${q.q}`).join('\n'), minWords: null, ctx, transcriptField: true })));
   return wrap;
 }
 
@@ -238,9 +243,8 @@ export function vocabBlock(words, ctx) {
   const area = h('div', { class: 'card', 'aria-live': 'polite' });
   const prog = h('div', { class: 'small muted' });
   const table = h('details', { class: 'reveal' }, h('summary', null, 'Ver lista completa'), h('table', { class: 'simple' },
-    h('thead', null, h('tr', null, ['Palabra', 'Significado', 'ES', 'Ejemplo'].map((t) => h('th', null, t)))),
-    h('tbody', null, cards.map((c) => h('tr', null, h('td', null, h('strong', null, c.w), ' ', h('span', { class: 'muted' }, c.pos)), h('td', null, c.def), h('td', null, c.es), h('td', null, c.ex))))));
-  function speak(txt) { if ('speechSynthesis' in window) { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(txt); u.lang = 'en-US'; u.rate = .9; window.speechSynthesis.speak(u); } }
+    h('thead', null, h('tr', null, ['Palabra', 'Pronunciación', 'Significado', 'ES', 'Ejemplo'].map((t) => h('th', null, t)))),
+    h('tbody', null, cards.map((c) => h('tr', null, h('td', null, h('strong', null, c.w), ' ', h('span', { class: 'muted' }, c.pos)), h('td', null, ipaOf(c.w) ? `/${ipaOf(c.w)}/` : ''), h('td', null, c.def), h('td', null, c.es), h('td', null, c.ex))))));
   function show() {
     if (i >= cards.length) {
       area.replaceChildren(h('div', { class: 'notice good' }, `Listo: ${cards.length} palabras añadidas a tu repaso espaciado. Volverán a aparecer en «Repaso» según cuánto te cuesten.`));
@@ -261,8 +265,9 @@ export function vocabBlock(words, ctx) {
       i++; show();
     } }, t)));
     const reveal = h('button', { class: 'btn', type: 'button', onclick: () => { back.hidden = false; grade.hidden = false; reveal.hidden = true; grade.querySelector('button').focus(); } }, 'Mostrar significado');
-    area.replaceChildren(h('div', { class: 'flash' }, h('div', { class: 'word' }, c.w), h('div', { class: 'muted' }, c.pos), back),
-      h('div', { class: 'btn-row', style: 'justify-content:center' }, h('button', { class: 'btn btn-ghost btn-small', type: 'button', onclick: () => speak(c.w) }, '🔊 Pronunciar'), reveal), grade);
+    const pc = pronControls(c);
+    area.replaceChildren(h('div', { class: 'flash' }, h('div', { class: 'word' }, c.w), pc.ipa, h('div', { class: 'muted' }, c.pos), back),
+      h('div', { class: 'btn-row', style: 'justify-content:center' }, ...pc.buttons, reveal), grade);
     reveal.focus();
   }
   show();

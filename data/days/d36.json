@@ -1,0 +1,257 @@
+{
+ "n": 36,
+ "objectives": [
+  "Tomar notas de una charla y reconstruirla en un resumen oral de 45 s.",
+  "Parafrasear en lugar de repetir frases literales.",
+  "Responder 5 preguntas de una charla de psicología."
+ ],
+ "vocab": {
+  "theme": "Psicología y comportamiento",
+  "words": [
+   [
+    "procrastinate",
+    "verb",
+    "to delay doing something",
+    "procrastinar",
+    "Students often procrastinate before exams."
+   ],
+   [
+    "discount",
+    "verb",
+    "to treat as less important",
+    "descontar / restar valor",
+    "People discount distant rewards."
+   ],
+   [
+    "bias",
+    "noun",
+    "a systematic tendency to think in a certain way",
+    "sesgo",
+    "Confirmation bias affects decisions."
+   ],
+   [
+    "regulation",
+    "noun",
+    "control or management",
+    "regulación",
+    "Emotion regulation helps focus."
+   ],
+   [
+    "momentum",
+    "noun",
+    "the force that keeps something moving forward",
+    "impulso",
+    "Early success builds momentum."
+   ],
+   [
+    "vague",
+    "adj",
+    "not clear or precise",
+    "vago",
+    "A vague assignment is hard to start."
+   ],
+   [
+    "shrink",
+    "verb",
+    "to make smaller",
+    "reducir",
+    "Shrink the task to one step."
+   ],
+   [
+    "immediate",
+    "adj",
+    "happening now or at once",
+    "inmediato",
+    "An immediate reward."
+   ],
+   [
+    "counter",
+    "verb",
+    "to act against",
+    "contrarrestar",
+    "Counter procrastination with small steps."
+   ],
+   [
+    "concrete",
+    "adj",
+    "specific and real",
+    "concreto",
+    "Make the reward concrete."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d36.md",
+ "videos": {
+  "ids": [
+   "l-notes-toefl",
+   "l-notes-1"
+  ],
+  "search": "TOEFL listening note taking summary practice"
+ },
+ "practice": [
+  {
+   "kind": "listening",
+   "id": "d36-p1",
+   "title": "Charla: por qué procrastinamos (≈ 170 palabras)",
+   "minutes": 18,
+   "audio": {
+    "file": "audio/d36-talk.mp3",
+    "segments": [
+     {
+      "voice": "af_sarah",
+      "text": "Why do we procrastinate even when we know it hurts us? Psychologists point to a concept called temporal discounting. It means that rewards in the distant future feel less valuable to us than rewards right now. Studying for an exam in three weeks is a distant reward; watching a video tonight is an immediate one."
+     },
+     {
+      "voice": "af_sarah",
+      "text": "This bias becomes stronger when a task feels unpleasant or unclear. In one study, students who had to start a vague assignment delayed it twice as long as those who received a step-by-step list. The researchers concluded that procrastination is not laziness but a problem of emotion regulation."
+     },
+     {
+      "voice": "af_sarah",
+      "text": "So how can you counter it? First, make the future reward concrete, for example by scheduling a small treat after each study block. Second, shrink the first step so it takes only two minutes. Starting is the hardest part; once you begin, momentum usually carries you forward."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "d36-l1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the main point of the talk?",
+     "options": [
+      "Procrastination is driven by how we value present versus future rewards",
+      "People procrastinate because they are lazy",
+      "Students should avoid long assignments",
+      "Videos are harmful to learning"
+     ],
+     "answer": 0,
+     "explain": "Concepto central: temporal discounting."
+    },
+    {
+     "id": "d36-l2",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What happened to students who received a step-by-step list?",
+     "options": [
+      "They started the assignment sooner",
+      "They delayed it twice as long",
+      "They refused to start",
+      "They finished late"
+     ],
+     "answer": 0,
+     "explain": "Los que tenían vaguedad se retrasaron el doble; los de la lista, no."
+    },
+    {
+     "id": "d36-l3",
+     "type": "mcq",
+     "qtype": "organization",
+     "q": "Why does the speaker mention studying in three weeks versus watching a video tonight?",
+     "options": [
+      "To illustrate a distant versus an immediate reward",
+      "To criticize videos",
+      "To describe a study schedule",
+      "To compare two exams"
+     ],
+     "answer": 0,
+     "explain": "Es el ejemplo de la recompensa lejana vs. inmediata."
+    },
+    {
+     "id": "d36-l4",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What does the speaker suggest as a first step?",
+     "options": [
+      "Making it so small that it takes two minutes",
+      "Waiting until you feel motivated",
+      "Studying for three hours",
+      "Asking for an extension"
+     ],
+     "answer": 0,
+     "explain": "«shrink the first step so it takes only two minutes»."
+    },
+    {
+     "id": "d36-l5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about the researchers' view?",
+     "options": [
+      "Procrastination is mainly about managing feelings",
+      "Procrastinators cannot change",
+      "Vague tasks are always easy",
+      "Rewards should be avoided"
+     ],
+     "answer": 0,
+     "explain": "«not laziness but a problem of emotion regulation»."
+    }
+   ],
+   "noteTaking": true
+  },
+  {
+   "kind": "speaking",
+   "task": "free",
+   "id": "d36-p2",
+   "title": "Resumen oral de la charla (45 s)",
+   "minutes": 12,
+   "seconds": 45,
+   "prep": 20,
+   "intro": "Sin mirar tus notas más de lo necesario, **resume la charla en 45 segundos**: tema → idea clave → ejemplo → consejo. Tienes 20 s de preparación.",
+   "questions": [
+    {
+     "q": "Summarize the talk you just heard about procrastination, including the main idea, one example and one piece of advice.",
+     "model": "The talk explained that people procrastinate because of temporal discounting, which means that future rewards feel less valuable than immediate ones. For example, watching a video tonight feels better than studying for an exam in three weeks. The speaker also said that vague tasks make the problem worse, so the advice is to make the first step very small, like two minutes, and to reward yourself after each study block.",
+     "hint": "Estructura: topic → main idea → example → advice."
+    }
+   ],
+   "checklist": [
+    "Dije el tema en la primera frase",
+    "Incluí la idea clave",
+    "Incluí un ejemplo",
+    "Incluí un consejo",
+    "Parafraseé (no repetí frases literales)"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d36-q1",
+   "type": "mcq",
+   "qtype": "note-taking",
+   "q": "Which notes best capture \"temporal discounting = future rewards feel less valuable than now\"?",
+   "options": [
+    "TD: future < now (value)",
+    "temporal",
+    "every word",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "Símbolos y palabras clave."
+  },
+  {
+   "id": "d36-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "To summarize orally in 45 seconds, you should",
+   "options": [
+    "include only the main idea, one example and one piece of advice",
+    "read every note",
+    "add personal stories",
+    "repeat the lecture word for word"
+   ],
+   "answer": 0,
+   "explain": "Un resumen selecciona lo esencial."
+  },
+  {
+   "id": "d36-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "A good paraphrase",
+   "options": [
+    "changes the wording but keeps the meaning",
+    "copies the original",
+    "adds new opinions",
+    "is longer than the original"
+   ],
+   "answer": 0,
+   "explain": "Misma idea, otras palabras."
+  }
+ ]
+}

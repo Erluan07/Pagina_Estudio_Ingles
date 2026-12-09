@@ -110,6 +110,29 @@ ok(await page.locator('svg.chart').count() > 0, 'Progreso: se dibuja la gráfica
 await go('repaso', '?today=2026-11-07&tab=errores');
 ok(await page.locator('main h1').count() > 0, 'Repaso de errores se renderiza');
 
+
+// 10. Revisión con IA (prompt copiable) y pronunciación en tarjetas
+await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
+await go('dia/6', '?today=2026-11-06');
+await page.locator('#step-practice-d06-p1 > summary').click();
+await page.locator('#step-practice-d06-p1 textarea').first().fill('Dear Mr. Collins, I am writing regarding the feedback on my midterm report. I believe there may be a misunderstanding because I cited the source on page three. Would you be able to review it? I am available on Tuesday. Thank you for your time. Kind regards, Maria');
+await page.getByRole('button', { name: /Terminé/ }).click();
+await page.locator('.ai-panel > summary').click();
+await page.getByRole('button', { name: /Copiar prompt/ }).click();
+await page.waitForFunction(() => document.querySelector('.ai-panel textarea[readonly]').value.includes('NOTA_TOTAL'));
+const copied = await page.evaluate(() => navigator.clipboard.readText());
+ok(copied.includes('STUDENT RESPONSE') && copied.includes('Dear Mr. Collins'), 'IA: el prompt copiado incluye la tarea y tu texto');
+await page.locator('.ai-panel textarea[aria-label="Respuesta de la IA"]').fill('1. NOTA: 4.5 ... NOTA_TOTAL: 4.5');
+await page.waitForFunction(() => document.querySelector('.ai-panel input[type=number]').value === '4.5');
+await page.getByRole('button', { name: /Guardar la nota de la IA/ }).click();
+state = await page.evaluate(() => JSON.parse(localStorage.getItem('toefl-twente-v1')));
+ok(state.evals.some((e) => e.kind === 'ia' && e.band === 4.5 && e.skill === 'writing'), 'IA: la nota se guarda como evaluación de Writing');
+await go('dia/2', '?today=2026-12-09');
+await page.waitForSelector('#step-warmup .flash .pron');
+ok((await page.locator('#step-warmup .pron').first().innerText()).startsWith('/'), 'Vocabulario: se muestra la pronunciación IPA');
+const pr = await page.request.get(BASE + 'audio/pron/analyse.mp3');
+ok(pr.ok() && (await pr.body()).length > 1000, 'Vocabulario: existe el audio de pronunciación');
+
 console.log('\nErrores de consola:', errors.length ? '\n' + errors.join('\n') : 'ninguno');
 await browser.close();
 process.exit(failed || errors.length ? 1 : 0);

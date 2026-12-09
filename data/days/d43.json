@@ -1,0 +1,341 @@
+{
+ "n": 43,
+ "objectives": [
+  "Resolver 10 ítems de Build a Sentence con un objetivo de 35 s por ítem.",
+  "Automatizar el esqueleto verbo-sujeto-bloques.",
+  "Evitar los errores de última hora (will be + base, relativas)."
+ ],
+ "vocab": {
+  "theme": "Verbos y estructuras frecuentes en Writing",
+  "words": [
+   [
+    "lack",
+    "verb",
+    "to not have enough of",
+    "carecer de",
+    "The plan lacked funding."
+   ],
+   [
+    "narrow",
+    "adj",
+    "small in margin",
+    "estrecho",
+    "A narrow margin."
+   ],
+   [
+    "reject",
+    "verb",
+    "to refuse to accept",
+    "rechazar",
+    "The proposal was rejected."
+   ],
+   [
+    "renovate",
+    "verb",
+    "to repair and improve a building",
+    "renovar",
+    "The hall is being renovated."
+   ],
+   [
+    "postpone",
+    "verb",
+    "to delay to a later time",
+    "aplazar",
+    "We postponed the meeting."
+   ],
+   [
+    "outcome",
+    "noun",
+    "the final result",
+    "resultado",
+    "The outcome was positive."
+   ],
+   [
+    "expect",
+    "verb",
+    "to think something will happen",
+    "esperar",
+    "Results were better than expected."
+   ],
+   [
+    "whenever",
+    "conj",
+    "every time that",
+    "siempre que",
+    "Call me whenever you need."
+   ],
+   [
+    "recommend",
+    "verb",
+    "to suggest",
+    "recomendar",
+    "He recommended the course."
+   ],
+   [
+    "available",
+    "adj",
+    "able to be used or obtained",
+    "disponible",
+    "More data became available."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d43.md",
+ "videos": {
+  "ids": [
+   "w-bas-training"
+  ],
+  "search": "TOEFL Build a Sentence speed practice timed"
+ },
+ "practice": [
+  {
+   "kind": "questions",
+   "id": "d43-p1",
+   "title": "Build a Sentence contra reloj (10 ítems)",
+   "minutes": 8,
+   "intro": "**Pon un temporizador de 6 minutos** y resuelve los 10 ítems (≈ 35 s cada uno). Si te pasas, anota cuáles te costaron.",
+   "items": [
+    {
+     "id": "d43-b1",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "When did the meeting end?",
+     "words": [
+      "It",
+      "we",
+      "than",
+      "expected.",
+      "had",
+      "ended",
+      "earlier"
+     ],
+     "answer": "It ended earlier than we had expected.",
+     "explain": "earlier than + pasado perfecto."
+    },
+    {
+     "id": "d43-b2",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "What are you working on?",
+     "words": [
+      "I",
+      "am",
+      "report",
+      "energy",
+      "a",
+      "writing",
+      "renewable",
+      "on",
+      "policies."
+     ],
+     "answer": "I am writing a report on renewable energy policies.",
+     "explain": "Presente continuo + on + tema."
+    },
+    {
+     "id": "d43-b3",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "Who recommended this course?",
+     "words": [
+      "take",
+      "it",
+      "that",
+      "this",
+      "suggested",
+      "semester.",
+      "My",
+      "advisor",
+      "I"
+     ],
+     "answer": "My advisor suggested that I take it this semester.",
+     "explain": "suggested that + sujeto + base."
+    },
+    {
+     "id": "d43-b4",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "Why did the project fail?",
+     "words": [
+      "lacked",
+      "the",
+      "that",
+      "been",
+      "funding",
+      "had",
+      "promised.",
+      "It"
+     ],
+     "answer": "It lacked the funding that had been promised.",
+     "explain": "Relativa con pasiva perfecta."
+    },
+    {
+     "id": "d43-b5",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "How often do you visit the library?",
+     "words": [
+      "need",
+      "I",
+      "quiet",
+      "go",
+      "a",
+      "study.",
+      "I",
+      "place",
+      "to",
+      "there",
+      "whenever"
+     ],
+     "answer": "I go there whenever I need a quiet place to study.",
+     "explain": "whenever + cláusula."
+    },
+    {
+     "id": "d43-b6",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "What was the outcome of the vote?",
+     "words": [
+      "The",
+      "by",
+      "a",
+      "proposal",
+      "margin.",
+      "narrow",
+      "rejected",
+      "was"
+     ],
+     "answer": "The proposal was rejected by a narrow margin.",
+     "explain": "Pasiva + by + margen."
+    },
+    {
+     "id": "d43-b7",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "Do you know where the conference will be held?",
+     "words": [
+      "I",
+      "will",
+      "Amsterdam.",
+      "sure,",
+      "but",
+      "think",
+      "it",
+      "in",
+      "I",
+      "am",
+      "be",
+      "not"
+     ],
+     "answer": "I am not sure, but I think it will be in Amsterdam.",
+     "explain": "Dos cláusulas con but."
+    },
+    {
+     "id": "d43-b8",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "Which topics will the exam cover?",
+     "words": [
+      "will",
+      "everything",
+      "weeks.",
+      "that",
+      "It",
+      "cover",
+      "six",
+      "we",
+      "discussed",
+      "first",
+      "the",
+      "in"
+     ],
+     "answer": "It will cover everything that we discussed in the first six weeks.",
+     "explain": "everything that + pasado."
+    },
+    {
+     "id": "d43-b9",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "What did the committee decide?",
+     "words": [
+      "postpone",
+      "data",
+      "decision",
+      "the",
+      "They",
+      "to",
+      "agreed",
+      "became",
+      "until",
+      "available.",
+      "more"
+     ],
+     "answer": "They agreed to postpone the decision until more data became available.",
+     "explain": "agreed to + until + cláusula."
+    },
+    {
+     "id": "d43-b10",
+     "type": "order",
+     "qtype": "build-sentence",
+     "context": "Why is the cafeteria closed?",
+     "words": [
+      "reopen",
+      "next",
+      "being",
+      "month.",
+      "will",
+      "renovated",
+      "is",
+      "It",
+      "and"
+     ],
+     "answer": "It is being renovated and will reopen next month.",
+     "explain": "Pasiva presente continua + futuro."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d43-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Under time pressure in Build a Sentence you should first find",
+   "options": [
+    "the conjugated verb and its subject",
+    "the longest word",
+    "the punctuation",
+    "the last word"
+   ],
+   "answer": 0,
+   "explain": "Verbo y sujeto son el esqueleto."
+  },
+  {
+   "id": "d43-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "The target time per Build a Sentence item is about",
+   "options": [
+    "30-40 seconds",
+    "3 minutes",
+    "10 seconds",
+    "5 minutes"
+   ],
+   "answer": 0,
+   "explain": "10 ítems en pocos minutos (Writing son 23 min en total con email y discusión)."
+  },
+  {
+   "id": "d43-q3",
+   "type": "mcq",
+   "qtype": "grammar",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "It will be reopen next month.",
+    "It will reopen next month.",
+    "It will reopening next month.",
+    "It will to reopen next month."
+   ],
+   "answer": 1,
+   "explain": "will + verbo base."
+  }
+ ]
+}

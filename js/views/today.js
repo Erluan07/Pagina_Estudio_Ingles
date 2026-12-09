@@ -8,6 +8,7 @@ import { createQuestionSet } from '../quiz.js';
 import { renderBlock, vocabBlock, writingBlock, speakingBlock, authenticBlock, videoBlock } from '../practice.js';
 import { sessionMinutes } from '../timer.js';
 import { isDue } from '../srs.js';
+import { loadPron } from '../pron.js';
 
 const SKILL_CLASS = (d) => (['reading', 'listening', 'writing', 'speaking'].includes(d.skill) ? d.skill : d.type === 'rest' ? 'rest' : d.type.startsWith('mock') ? 'mock' : d.skill);
 const SKILL_LABEL = { reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking', mixed: 'Mixto', review: 'Repaso', mock: 'Simulacro', rest: 'Descanso' };
@@ -186,7 +187,7 @@ export async function viewDay(parts) {
 
   // 1. Calentamiento de vocabulario
   if (content?.vocab) {
-    list.push({ id: 'warmup', title: `Calentamiento: vocabulario académico${content.vocab.theme ? ' · ' + content.vocab.theme : ''}`, minutes: 10, build: async (done) => vocabBlock(content.vocab.words, { day: n, onDone: () => done('warmup') }) });
+    list.push({ id: 'warmup', title: `Calentamiento: vocabulario académico${content.vocab.theme ? ' · ' + content.vocab.theme : ''}`, minutes: 10, build: async (done) => { await loadPron(); return vocabBlock(content.vocab.words, { day: n, onDone: () => done('warmup') }); } });
   } else {
     list.push({ id: 'warmup', title: 'Calentamiento: vocabulario', minutes: 10, build: async (done) => h('div', null,
       h('p', null, 'Esta sesión aún no trae lista de palabras propia. Haz esto en su lugar (10 min):'),

@@ -1,0 +1,92 @@
+{
+ "n": 49,
+ "objectives": [
+  "Mini-simulacro con proporciones cercanas al blueprint (≈ 45 %).",
+  "Revisar la evolución de las cuatro habilidades desde el diagnóstico.",
+  "Planificar las últimas tres semanas."
+ ],
+ "vocab": {
+  "theme": "Verbos de análisis y comparación",
+  "words": [
+   [
+    "compare",
+    "verb",
+    "to examine similarities and differences",
+    "comparar",
+    "Compare the two proposals."
+   ],
+   [
+    "contrast",
+    "verb",
+    "to show differences",
+    "contrastar",
+    "Contrast the results."
+   ],
+   [
+    "assess",
+    "verb",
+    "to judge the quality of",
+    "evaluar",
+    "Assess the evidence."
+   ],
+   [
+    "evaluate",
+    "verb",
+    "to judge value",
+    "evaluar",
+    "Evaluate the options."
+   ],
+   [
+    "interpret",
+    "verb",
+    "to explain the meaning",
+    "interpretar",
+    "Interpret the graph."
+   ],
+   [
+    "illustrate",
+    "verb",
+    "to explain with examples",
+    "ilustrar",
+    "This example illustrates the point."
+   ],
+   [
+    "imply",
+    "verb",
+    "to suggest indirectly",
+    "implicar",
+    "The data imply a trend."
+   ],
+   [
+    "demonstrate",
+    "verb",
+    "to show clearly",
+    "demostrar",
+    "The study demonstrates a link."
+   ],
+   [
+    "undertake",
+    "verb",
+    "to begin a task",
+    "emprender",
+    "They undertook a survey."
+   ],
+   [
+    "conclude",
+    "verb",
+    "to decide after thinking",
+    "concluir",
+    "The report concludes that…"
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d49.md",
+ "videos": {
+  "ids": [
+   "w-mistakes"
+  ],
+  "search": "TOEFL 2026 final weeks study plan review"
+ },
+ "practice": [],
+ "quiz": []
+}

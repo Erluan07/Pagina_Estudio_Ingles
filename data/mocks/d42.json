@@ -1,0 +1,1585 @@
+{
+ "title": "Simulacro largo 3 (proporciones oficiales)",
+ "day": 42,
+ "intro": "Proporciones cercanas al blueprint 2026: 30 huecos de Complete the Words, 2 sets de Daily Life, 2 pasajes (10 ítems), 15 respuestas cortas, 2 conversaciones, 2 anuncios y 2 charlas, 10 Build a Sentence, email, discusión, 7 Listen and Repeat y 4 entrevistas (≈ 75 minutos).",
+ "sections": [
+  {
+   "skill": "reading",
+   "title": "Reading",
+   "minutes": 22,
+   "what": "Complete the Words (30) + 2 sets Daily Life + 2 pasajes",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d42-r-b1",
+     "title": "Complete the Words (30 huecos)",
+     "items": [
+      {
+       "id": "mk-d42-r-cw1",
+       "type": "cloze",
+       "qtype": "complete-words",
+       "q": "Completa las palabras (escribe solo las letras que faltan).",
+       "text": "{{Cartogr|aphers}} have long struggled with a basic {{geome|tric}} problem: it is impossible to {{repre|sent}} the curved {{surf|ace}} of the Earth on a flat map without {{disto|rtion}}. Different {{projec|tions}} {{pres|erve}} different {{prope|rties}}, such as area, shape, or distance, but none can preserve them all {{simulta|neously}}. {{Conseq|uently}}, the choice of a projection reflects the purpose of the map.",
+       "explain": ""
+      },
+      {
+       "id": "mk-d42-r-cw2",
+       "type": "cloze",
+       "qtype": "complete-words",
+       "q": "Completa las palabras (escribe solo las letras que faltan).",
+       "text": "{{Vacc|ines}} work by training the {{imm|une}} system to {{recog|nize}} a {{path|ogen}} without causing the disease itself. After {{vaccin|ation}}, {{specia|lized}} cells remember the invader and {{resp|ond}} rapidly if it appears again. When a {{suffi|cient}} {{propo|rtion}} of a population is immunized, the spread of infection slows {{dramat|ically}}, which indirectly protects those who cannot be vaccinated.",
+       "explain": ""
+      },
+      {
+       "id": "mk-d42-r-cw3",
+       "type": "cloze",
+       "qtype": "complete-words",
+       "q": "Completa las palabras (escribe solo las letras que faltan).",
+       "text": "{{Stor|ing}} {{electr|icity}} remains one of the greatest challenges of {{renew|able}} energy. Solar panels and wind turbines generate power {{intermi|ttently}}, so {{surp|lus}} electricity must be saved for periods of low {{produ|ction}}. Besides {{conven|tional}} batteries, engineers are {{experim|enting}} with pumped hydropower, {{compr|essed}} air, and even heated sand to store energy {{effici|ently}}.",
+       "explain": ""
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "subtype": "daily",
+     "id": "mk-d42-r-b2",
+     "title": "Daily Life · set 1",
+     "passage": "BIKE SHARE PROGRAM — Terms of Use\n• Students receive 30 free minutes per ride; additional time costs €0.50 per 15 minutes.\n• Bikes must be returned to a docking station. Bikes left elsewhere incur a €15 relocation fee.\n• Report a damaged bike through the app before riding; otherwise you may be charged for the damage.\n• Riding is prohibited between midnight and 5:00 a.m.",
+     "items": [
+      {
+       "id": "mk-d42-r-1",
+       "type": "mcq",
+       "qtype": "condition",
+       "q": "What happens if a bike is left outside a docking station?",
+       "options": [
+        "A €15 fee is charged",
+        "The ride is free",
+        "The account is closed",
+        "Nothing"
+       ],
+       "answer": 0,
+       "explain": "Cargo de reubicación de 15 euros."
+      },
+      {
+       "id": "mk-d42-r-2",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "When is riding prohibited?",
+       "options": [
+        "Between midnight and 5:00 a.m.",
+        "On weekends",
+        "After 30 minutes",
+        "During rain"
+       ],
+       "answer": 0,
+       "explain": "Prohibido de medianoche a 5:00."
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "subtype": "daily",
+     "id": "mk-d42-r-b3",
+     "title": "Daily Life · set 2",
+     "passage": "Subject: Your scholarship interview\n\nDear applicant,\n\nYou have been shortlisted for the Excellence Scholarship. Interviews will take place online on March 4 and 5. Please choose a 30-minute slot through the link below no later than February 25; after that date, slots will be assigned automatically. Prepare a two-minute presentation about your most significant academic achievement. A stable internet connection and a quiet room are required. If you wish to request a reschedule, you must email us at least 48 hours in advance, giving a valid reason.\n\nScholarship Office",
+     "items": [
+      {
+       "id": "mk-d42-r-3",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "How long is each interview slot?",
+       "options": [
+        "30 minutes",
+        "Two minutes",
+        "48 hours",
+        "One hour"
+       ],
+       "answer": 0,
+       "explain": "Franjas de 30 minutos."
+      },
+      {
+       "id": "mk-d42-r-4",
+       "type": "mcq",
+       "qtype": "condition",
+       "q": "What happens if an applicant does not choose a slot by February 25?",
+       "options": [
+        "Slots are assigned automatically",
+        "The application is rejected",
+        "The interview is cancelled",
+        "They interview in person"
+       ],
+       "answer": 0,
+       "explain": "Se asignan automáticamente."
+      },
+      {
+       "id": "mk-d42-r-5",
+       "type": "mcq",
+       "qtype": "condition",
+       "q": "What is required to reschedule?",
+       "options": [
+        "An email at least 48 hours in advance with a valid reason",
+        "A phone call on the day",
+        "A new application",
+        "Nothing"
+       ],
+       "answer": 0,
+       "explain": "Aviso con 48 h y motivo válido."
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "id": "mk-d42-r-b4",
+     "title": "Academic Passage 1",
+     "passage": "The idea that money emerged from barter, with people swapping goats for grain until someone invented coins, is widely repeated in textbooks. Yet anthropologists have found little evidence for such societies. In small communities, people typically relied on mutual obligations: neighbors helped one another, trusting that favors would be returned.\n\nMoney, many scholars now argue, arose differently. Early states needed to record debts and collect taxes, so they established units of account. Clay tablets from ancient Mesopotamia list quantities of grain owed and silver weights long before coins appeared. Coins themselves came later, around 600 BCE, and were often used to pay soldiers.\n\nThis revised account matters because it changes how we understand markets. If money began as a record of obligation rather than a convenience for traders, then it has always been tied to social relationships and political authority.",
+     "items": [
+      {
+       "id": "mk-d42-r-6",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What is the passage mainly about?",
+       "options": [
+        "A revised view of how money originated",
+        "How to trade goats",
+        "The history of Mesopotamia",
+        "Why coins are valuable"
+       ],
+       "answer": 0,
+       "explain": "Revisión del origen del dinero."
+      },
+      {
+       "id": "mk-d42-r-7",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "According to the passage, what did people in small communities typically rely on?",
+       "options": [
+        "Mutual obligations",
+        "Coins",
+        "Written contracts",
+        "Taxes"
+       ],
+       "answer": 0,
+       "explain": "Obligaciones mutuas."
+      },
+      {
+       "id": "mk-d42-r-8",
+       "type": "mcq",
+       "qtype": "vocab",
+       "q": "\"revised\" in the last paragraph is closest to",
+       "options": [
+        "updated after reconsideration",
+        "expensive",
+        "ancient",
+        "unproven"
+       ],
+       "answer": 0,
+       "explain": "revised = revisado/actualizado."
+      },
+      {
+       "id": "mk-d42-r-9",
+       "type": "mcq",
+       "qtype": "purpose",
+       "q": "Why does the author mention clay tablets?",
+       "options": [
+        "To give evidence that debt records preceded coins",
+        "To describe pottery",
+        "To criticize historians",
+        "To explain taxes today"
+       ],
+       "answer": 0,
+       "explain": "Evidencia de registros anteriores a las monedas."
+      },
+      {
+       "id": "mk-d42-r-10",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What does the author imply about money?",
+       "options": [
+        "It is connected to social and political structures",
+        "It was invented by traders",
+        "It is a purely economic tool",
+        "It began with coins"
+       ],
+       "answer": 0,
+       "explain": "Última oración del texto."
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "id": "mk-d42-r-b5",
+     "title": "Academic Passage 2",
+     "passage": "Tardigrades, microscopic animals less than a millimeter long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures near absolute zero, intense radiation, and even the vacuum of space. Their secret lies partly in a process called cryptobiosis: when water disappears, they curl into a dry, shriveled form and nearly stop their metabolism.\n\nScientists have identified proteins unique to tardigrades that appear to protect cells by forming a glass-like matrix around fragile molecules. Remarkably, when these proteins were introduced into other organisms such as yeast, the cells became more tolerant of drying.\n\nThe findings have practical potential. Researchers are exploring whether similar protection could preserve vaccines without refrigeration, which would be especially valuable in regions with unreliable electricity.",
+     "items": [
+      {
+       "id": "mk-d42-r-11",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What is cryptobiosis?",
+       "options": [
+        "A state in which metabolism nearly stops when water disappears",
+        "A type of radiation",
+        "A tardigrade food",
+        "A kind of protein"
+       ],
+       "answer": 0,
+       "explain": "Definición del proceso."
+      },
+      {
+       "id": "mk-d42-r-12",
+       "type": "mcq",
+       "qtype": "organization",
+       "q": "How is the passage organized?",
+       "options": [
+        "Phenomenon, mechanism, then practical application",
+        "Chronology",
+        "Two competing theories",
+        "A list of animals"
+       ],
+       "answer": 0,
+       "explain": "Fenómeno → mecanismo → aplicación."
+      },
+      {
+       "id": "mk-d42-r-13",
+       "type": "mcq",
+       "qtype": "vocab",
+       "q": "\"tolerant\" in paragraph 2 is closest in meaning to",
+       "options": [
+        "able to withstand",
+        "afraid of",
+        "dependent on",
+        "similar to"
+       ],
+       "answer": 0,
+       "explain": "tolerant of drying = soporta la desecación."
+      },
+      {
+       "id": "mk-d42-r-14",
+       "type": "mcq",
+       "qtype": "negative-fact",
+       "q": "Which is NOT mentioned as a condition tardigrades survive?",
+       "options": [
+        "Intense radiation",
+        "Near absolute zero",
+        "Vacuum of space",
+        "Deep ocean pressure"
+       ],
+       "answer": 3,
+       "explain": "La presión del fondo marino no se menciona."
+      },
+      {
+       "id": "mk-d42-r-15",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "Why would the protective proteins be valuable for vaccines?",
+       "options": [
+        "They could keep them stable without refrigeration",
+        "They would make vaccines cheaper to ship by air only",
+        "They kill bacteria",
+        "They increase electricity"
+       ],
+       "answer": 0,
+       "explain": "Aplicación práctica citada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "listening",
+   "title": "Listening",
+   "minutes": 22,
+   "what": "15 respuestas cortas, 2 conversaciones, 2 anuncios, 2 charlas",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d42-l-b1",
+     "title": "Listen and Choose a Response (15)",
+     "items": [
+      {
+       "id": "mk-d42-l-c1",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "It depends on your interests. What are you thinking of studying later?",
+        "Electives are optional pens.",
+        "I choose chocolate.",
+        "Recommendations are elective."
+       ],
+       "answer": 0,
+       "explain": "Pide recomendación → pregunta guía.",
+       "audio": {
+        "file": "audio/mk-d42-l-c1.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "I'm not sure which elective to choose. Any recommendations?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c2",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Labs are scientific.",
+        "I believe it's closed on weekends, but it's worth checking the website.",
+        "Sunday is a day.",
+        "I opened a laboratory."
+       ],
+       "answer": 1,
+       "explain": "Pregunta de horario → respuesta cautelosa.",
+       "audio": {
+        "file": "audio/mk-d42-l-c2.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "Would you happen to know if the lab is open on Sunday?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c3",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "White is a color.",
+        "I mind my business.",
+        "Go ahead. I haven't erased it yet.",
+        "Photos are quick."
+       ],
+       "answer": 2,
+       "explain": "Permiso → concederlo.",
+       "audio": {
+        "file": "audio/mk-d42-l-c3.mp3",
+        "segments": [
+         {
+          "voice": "af_river",
+          "text": "Do you mind if I take a quick photo of the whiteboard?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c4",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Libraries are findable.",
+        "I found a coin.",
+        "Systems are new.",
+        "It's a bit confusing at first, but I'm getting used to it."
+       ],
+       "answer": 3,
+       "explain": "Pide valoración → respuesta con matiz.",
+       "audio": {
+        "file": "audio/mk-d42-l-c4.mp3",
+        "segments": [
+         {
+          "voice": "bm_george",
+          "text": "How are you finding the new library system so far?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c5",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "You should email the instructor right away and explain.",
+        "Assignments are due.",
+        "Today is Monday.",
+        "Late is not early."
+       ],
+       "answer": 0,
+       "explain": "Problema → acción recomendada.",
+       "audio": {
+        "file": "audio/mk-d42-l-c5.mp3",
+        "segments": [
+         {
+          "voice": "af_sarah",
+          "text": "I didn't realize the assignment was due today. Is it too late?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c6",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Routes are fast.",
+        "Cutting through the courtyard saves about five minutes.",
+        "Science is a building.",
+        "I rooted for the team."
+       ],
+       "answer": 1,
+       "explain": "Pregunta de ruta → indicación.",
+       "audio": {
+        "file": "audio/mk-d42-l-c6.mp3",
+        "segments": [
+         {
+          "voice": "am_eric",
+          "text": "Which route is faster to the science building?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c7",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Exchange is trading.",
+        "I think about thinking.",
+        "I think it's a great opportunity, especially if you want to improve your language skills.",
+        "Programs are applied."
+       ],
+       "answer": 2,
+       "explain": "Pide opinión → valoración con razón.",
+       "audio": {
+        "file": "audio/mk-d42-l-c7.mp3",
+        "segments": [
+         {
+          "voice": "af_heart",
+          "text": "I'm thinking about applying for the exchange program. What do you think?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c8",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Registrars are officers.",
+        "I excuse you.",
+        "The office is gray.",
+        "Take the stairs to the second floor and turn right."
+       ],
+       "answer": 3,
+       "explain": "Pregunta de dirección → indicación.",
+       "audio": {
+        "file": "audio/mk-d42-l-c8.mp3",
+        "segments": [
+         {
+          "voice": "bm_lewis",
+          "text": "Excuse me, could you tell me how to get to the registrar's office?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c9",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Why not try both and see which works better for this course?",
+        "Alone is lonely.",
+        "Groups are round.",
+        "I decided yesterday."
+       ],
+       "answer": 0,
+       "explain": "Duda → sugerencia práctica.",
+       "audio": {
+        "file": "audio/mk-d42-l-c9.mp3",
+        "segments": [
+         {
+          "voice": "af_nicole",
+          "text": "I can't decide whether to study alone or join a group."
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c10",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Emails are electronic.",
+        "Yes, the seminar now starts half an hour later.",
+        "Schedules are charged.",
+        "I changed my shoes."
+       ],
+       "answer": 1,
+       "explain": "Pregunta por información → dato.",
+       "audio": {
+        "file": "audio/mk-d42-l-c10.mp3",
+        "segments": [
+         {
+          "voice": "am_michael",
+          "text": "Did you get the email about the schedule change?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c11",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Coffee is a bean.",
+        "Strong is powerful.",
+        "I can ask them to add more milk, if you like.",
+        "Me is a pronoun."
+       ],
+       "answer": 2,
+       "explain": "Queja leve → oferta de solución.",
+       "audio": {
+        "file": "audio/mk-d42-l-c11.mp3",
+        "segments": [
+         {
+          "voice": "bf_isabella",
+          "text": "This coffee is much too strong for me."
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c12",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Lunch is a meal.",
+        "Okay is O.K.",
+        "Before is first.",
+        "That works for me. How about one-thirty?"
+       ],
+       "answer": 3,
+       "explain": "Cambio de horario → aceptar y proponer.",
+       "audio": {
+        "file": "audio/mk-d42-l-c12.mp3",
+        "segments": [
+         {
+          "voice": "am_liam",
+          "text": "Would it be okay if we met after lunch instead of before?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c13",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Let's go through it together tonight. Which part is confusing?",
+        "Reading is on paper.",
+        "Trouble is double.",
+        "Tomorrow is later."
+       ],
+       "answer": 0,
+       "explain": "Dificultad → apoyo y pregunta.",
+       "audio": {
+        "file": "audio/mk-d42-l-c13.mp3",
+        "segments": [
+         {
+          "voice": "af_kore",
+          "text": "I'm having trouble understanding the reading for tomorrow."
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c14",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Paper is white.",
+        "There's a new pack in the cabinet under the desk.",
+        "Printers are out.",
+        "Again is repeated."
+       ],
+       "answer": 1,
+       "explain": "Problema práctico → solución concreta.",
+       "audio": {
+        "file": "audio/mk-d42-l-c14.mp3",
+        "segments": [
+         {
+          "voice": "bm_daniel",
+          "text": "The printer says it's out of paper again."
+         }
+        ]
+       }
+      },
+      {
+       "id": "mk-d42-l-c15",
+       "type": "mcq",
+       "qtype": "choose-response",
+       "q": "Listen and choose the best response.",
+       "options": [
+        "Deadlines are lines.",
+        "Wonder is amazement.",
+        "It's possible. Several people have asked, so it's worth emailing the professor.",
+        "Extended is long."
+       ],
+       "answer": 2,
+       "explain": "Duda → respuesta con sugerencia.",
+       "audio": {
+        "file": "audio/mk-d42-l-c15.mp3",
+        "segments": [
+         {
+          "voice": "af_jessica",
+          "text": "I wonder whether the deadline might be extended."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b2",
+     "title": "Conversación 1",
+     "audio": {
+      "file": "audio/mk-d42-conv1.mp3",
+      "segments": [
+       {
+        "voice": "af_nicole",
+        "who": "Ana",
+        "text": "Hi Ben, I wanted to talk about scheduling the lab for our group project. Are you free on Thursday?"
+       },
+       {
+        "voice": "am_michael",
+        "who": "Ben",
+        "text": "Thursday afternoon works, but I have a seminar until three. Could we start at four?"
+       },
+       {
+        "voice": "af_nicole",
+        "who": "Ana",
+        "text": "That's fine, but the lab closes at six, and our experiment needs at least two hours."
+       },
+       {
+        "voice": "am_michael",
+        "who": "Ben",
+        "text": "True. Then maybe Friday morning? I know it's early, but we'd have the whole morning."
+       },
+       {
+        "voice": "af_nicole",
+        "who": "Ana",
+        "text": "Friday at nine is perfect. I'll book the lab and bring the samples."
+       },
+       {
+        "voice": "am_michael",
+        "who": "Ben",
+        "text": "Great. I'll prepare the data sheets and print the safety forms so we don't forget."
+       },
+       {
+        "voice": "af_nicole",
+        "who": "Ana",
+        "text": "Perfect. Let's also invite Chloe so she can see the setup."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-1",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What are the students mainly doing?",
+       "options": [
+        "Scheduling time to use the lab",
+        "Complaining about the lab",
+        "Writing a report",
+        "Buying samples"
+       ],
+       "answer": 0,
+       "explain": "Coordinan el horario del laboratorio."
+      },
+      {
+       "id": "mk-d42-l-2",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Why does Thursday not work well?",
+       "options": [
+        "The lab closes at six and the experiment needs two hours",
+        "Ben has an exam",
+        "The lab is closed",
+        "Ana is travelling"
+       ],
+       "answer": 0,
+       "explain": "Empezar a las 4 no deja dos horas."
+      },
+      {
+       "id": "mk-d42-l-3",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "When do they decide to meet?",
+       "options": [
+        "Friday at nine",
+        "Thursday at four",
+        "Friday at noon",
+        "Saturday morning"
+       ],
+       "answer": 0,
+       "explain": "Viernes a las nueve."
+      },
+      {
+       "id": "mk-d42-l-4",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What will Ben prepare?",
+       "options": [
+        "Data sheets and safety forms",
+        "The samples",
+        "The lab booking",
+        "A presentation"
+       ],
+       "answer": 0,
+       "explain": "Hojas de datos y formularios."
+      },
+      {
+       "id": "mk-d42-l-5",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Who will book the lab?",
+       "options": [
+        "Ana",
+        "Ben",
+        "Chloe",
+        "The professor"
+       ],
+       "answer": 0,
+       "explain": "Ana reserva el laboratorio."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b3",
+     "title": "Conversación 2",
+     "audio": {
+      "file": "audio/mk-d42-conv2.mp3",
+      "segments": [
+       {
+        "voice": "bf_emma",
+        "who": "Student",
+        "text": "Excuse me, I'm an international student, and I'm not sure how to register for health insurance."
+       },
+       {
+        "voice": "bm_lewis",
+        "who": "Advisor",
+        "text": "Certainly. In the Netherlands, health insurance is mandatory, and you must arrange it within four months of arriving."
+       },
+       {
+        "voice": "bf_emma",
+        "who": "Student",
+        "text": "Four months? I thought I had to do it immediately."
+       },
+       {
+        "voice": "bm_lewis",
+        "who": "Advisor",
+        "text": "The obligation starts at once, but the penalty applies only if you don't have it after four months, and the coverage is backdated. Still, I recommend doing it soon."
+       },
+       {
+        "voice": "bf_emma",
+        "who": "Student",
+        "text": "And where can I compare the plans?"
+       },
+       {
+        "voice": "bm_lewis",
+        "who": "Advisor",
+        "text": "There's a comparison website, and the university has a collective deal that offers a small discount. I can give you the leaflet."
+       },
+       {
+        "voice": "bf_emma",
+        "who": "Student",
+        "text": "That would be very helpful. Thank you."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-6",
+       "type": "mcq",
+       "qtype": "speaker-purpose",
+       "q": "Why does the student visit the advisor?",
+       "options": [
+        "To ask how to arrange health insurance",
+        "To complain about the university",
+        "To change her course",
+        "To apply for a visa"
+       ],
+       "answer": 0,
+       "explain": "Pregunta por el seguro médico."
+      },
+      {
+       "id": "mk-d42-l-7",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "When must insurance be arranged?",
+       "options": [
+        "Within four months of arrival",
+        "Immediately, with no exceptions",
+        "After one year",
+        "Before the semester"
+       ],
+       "answer": 0,
+       "explain": "Cuatro meses."
+      },
+      {
+       "id": "mk-d42-l-8",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What can be inferred about the penalty?",
+       "options": [
+        "It applies only after the four months pass",
+        "It applies immediately",
+        "It does not exist",
+        "It is paid by the university"
+       ],
+       "answer": 0,
+       "explain": "La penalización llega solo después de cuatro meses."
+      },
+      {
+       "id": "mk-d42-l-9",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What does the university offer?",
+       "options": [
+        "A collective deal with a small discount",
+        "Free insurance",
+        "A loan",
+        "A visa"
+       ],
+       "answer": 0,
+       "explain": "Acuerdo colectivo con descuento."
+      },
+      {
+       "id": "mk-d42-l-10",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What will the advisor give the student?",
+       "options": [
+        "A leaflet",
+        "A card",
+        "Money",
+        "A form to sign"
+       ],
+       "answer": 0,
+       "explain": "Un folleto."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b4",
+     "title": "Anuncio 1",
+     "audio": {
+      "file": "audio/mk-d42-ann1.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Attention, residents of Building C. Starting Monday, the elevators will be out of service for two days while they are being inspected. Please use the stairs, and let the front desk know if you need assistance with heavy luggage. The laundry room will remain open, but it will close one hour earlier, at ten p.m., during this period. Finally, a reminder that bicycles must not be stored in the hallways."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-11",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Why will the elevators be out of service?",
+       "options": [
+        "They are being inspected",
+        "They broke down",
+        "There is a power cut",
+        "They are being cleaned"
+       ],
+       "answer": 0,
+       "explain": "Inspección."
+      },
+      {
+       "id": "mk-d42-l-12",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What change affects the laundry room?",
+       "options": [
+        "It will close an hour earlier",
+        "It will be closed",
+        "It will open later",
+        "It will be free"
+       ],
+       "answer": 0,
+       "explain": "Cierra a las 22:00."
+      },
+      {
+       "id": "mk-d42-l-13",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What are residents reminded about?",
+       "options": [
+        "Bicycles must not be stored in the hallways",
+        "Visitors are prohibited",
+        "Pets are allowed",
+        "Noise after ten"
+       ],
+       "answer": 0,
+       "explain": "Bicicletas en pasillos."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b5",
+     "title": "Anuncio 2",
+     "audio": {
+      "file": "audio/mk-d42-ann2.mp3",
+      "segments": [
+       {
+        "voice": "am_eric",
+        "text": "Good afternoon, everyone. Next week's guest lecture by Dr. Kim has been moved from Tuesday to Thursday because of her travel schedule. The Thursday session will take place in Room 210 at four p.m. Attendance counts toward your participation grade, so please come on time. Also, Dr. Kim has asked us to read the short article posted on the course page before the lecture, since she will refer to it directly."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-14",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Why was the lecture moved?",
+       "options": [
+        "Because of the speaker's travel schedule",
+        "The room was unavailable",
+        "A holiday",
+        "A student request"
+       ],
+       "answer": 0,
+       "explain": "Horario de viaje de la ponente."
+      },
+      {
+       "id": "mk-d42-l-15",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "Why should students come on time?",
+       "options": [
+        "Attendance counts toward their grade",
+        "The doors lock",
+        "It is free",
+        "Coffee is served"
+       ],
+       "answer": 0,
+       "explain": "Cuenta para participación."
+      },
+      {
+       "id": "mk-d42-l-16",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What should students do before the lecture?",
+       "options": [
+        "Read the article on the course page",
+        "Submit an essay",
+        "Meet the speaker",
+        "Buy a book"
+       ],
+       "answer": 0,
+       "explain": "Leer el artículo."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b6",
+     "title": "Charla 1",
+     "audio": {
+      "file": "audio/mk-d42-talk1.mp3",
+      "segments": [
+       {
+        "voice": "af_river",
+        "text": "In 1964, a young woman was attacked near her apartment in New York, and newspapers reported that dozens of neighbors had heard her cries without calling the police. This story inspired psychologists to study what became known as the bystander effect: the more people who witness an emergency, the less likely any individual is to help."
+       },
+       {
+        "voice": "af_river",
+        "text": "In a classic experiment, participants heard a fellow student apparently suffer a seizure over an intercom. When participants believed they were alone, most reported the emergency immediately. When they believed four others had heard it too, far fewer acted. The researchers called this diffusion of responsibility: each person assumes someone else will step in."
+       },
+       {
+        "voice": "af_river",
+        "text": "What can we do about it? Studies show that people intervene more often when someone specifically addresses them, for example, 'You in the red jacket, please call an ambulance.' So in an emergency, direct a request to one person rather than to the crowd."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-17",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What is the talk mainly about?",
+       "options": [
+        "The bystander effect and how to counter it",
+        "A famous crime in New York",
+        "How to use intercoms",
+        "Why neighbors dislike police"
+       ],
+       "answer": 0,
+       "explain": "Efecto espectador."
+      },
+      {
+       "id": "mk-d42-l-18",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What did the experiment show?",
+       "options": [
+        "People helped less when they believed others were present",
+        "Everyone helped immediately",
+        "Participants ignored all emergencies",
+        "Intercoms caused seizures"
+       ],
+       "answer": 0,
+       "explain": "Menos ayuda con más testigos."
+      },
+      {
+       "id": "mk-d42-l-19",
+       "type": "mcq",
+       "qtype": "organization",
+       "q": "Why does the professor mention the person in the red jacket?",
+       "options": [
+        "To illustrate a way to reduce the effect",
+        "To describe a witness",
+        "To criticize police",
+        "To explain a seizure"
+       ],
+       "answer": 0,
+       "explain": "Ejemplo de cómo dirigir una petición."
+      },
+      {
+       "id": "mk-d42-l-20",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What would the professor probably advise in an emergency?",
+       "options": [
+        "Address a specific person directly",
+        "Wait for others",
+        "Leave the scene",
+        "Shout generally to the crowd"
+       ],
+       "answer": 0,
+       "explain": "Dirigirse a una persona concreta."
+      }
+     ]
+    },
+    {
+     "kind": "listening",
+     "id": "mk-d42-l-b7",
+     "title": "Charla 2",
+     "audio": {
+      "file": "audio/mk-d42-talk2.mp3",
+      "segments": [
+       {
+        "voice": "bm_george",
+        "text": "Let's look at why some bridges sway. In 1940, the Tacoma Narrows Bridge in Washington State twisted so violently in a moderate wind that it collapsed. For years, textbooks explained this as resonance, the effect that occurs when a force repeats at the same rate as an object's natural frequency."
+       },
+       {
+        "voice": "bm_george",
+        "text": "Engineers now think the real cause was more complex. The bridge deck acted like an airplane wing, and the wind created self-reinforcing vibrations known as aeroelastic flutter. Resonance in the simple textbook sense was not the main factor."
+       },
+       {
+        "voice": "bm_george",
+        "text": "The collapse changed bridge design forever. Today, engineers test scale models in wind tunnels and shape decks so the air flows smoothly around them. It's a reminder that even widely repeated explanations may need revising."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "mk-d42-l-21",
+       "type": "mcq",
+       "qtype": "main-idea",
+       "q": "What is the talk mainly about?",
+       "options": [
+        "The collapse of a bridge and the revised explanation for its cause",
+        "The history of Washington State",
+        "How to design wind tunnels",
+        "The best bridge materials"
+       ],
+       "answer": 0,
+       "explain": "Tacoma Narrows: causa revisada."
+      },
+      {
+       "id": "mk-d42-l-22",
+       "type": "mcq",
+       "qtype": "detail",
+       "q": "What do engineers now believe caused the bridge to twist?",
+       "options": [
+        "Aeroelastic flutter",
+        "Simple resonance",
+        "An earthquake",
+        "Heavy traffic"
+       ],
+       "answer": 0,
+       "explain": "Flameo aeroelástico."
+      },
+      {
+       "id": "mk-d42-l-23",
+       "type": "mcq",
+       "qtype": "speaker-purpose",
+       "q": "Why does the professor mention that textbooks explained it as resonance?",
+       "options": [
+        "To show that a common explanation was incomplete",
+        "To praise textbooks",
+        "To define frequency",
+        "To end the talk"
+       ],
+       "answer": 0,
+       "explain": "Para introducir la corrección."
+      },
+      {
+       "id": "mk-d42-l-24",
+       "type": "mcq",
+       "qtype": "inference",
+       "q": "What can be inferred about modern bridge design?",
+       "options": [
+        "It is informed by testing models in wind tunnels",
+        "It ignores wind",
+        "It never changes",
+        "It copies airplane wings exactly"
+       ],
+       "answer": 0,
+       "explain": "Pruebas en túnel de viento."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "writing",
+   "title": "Writing",
+   "minutes": 23,
+   "what": "10 Build a Sentence + email + discusión",
+   "blocks": [
+    {
+     "kind": "questions",
+     "id": "mk-d42-w-b1",
+     "title": "Build a Sentence (10)",
+     "items": [
+      {
+       "id": "mk-d42-w-1",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What did the report conclude?",
+       "words": [
+        "that",
+        "absenteeism.",
+        "concluded",
+        "the",
+        "had",
+        "new",
+        "reduced",
+        "policy",
+        "It"
+       ],
+       "answer": "It concluded that the new policy had reduced absenteeism.",
+       "explain": "concluded that + pasado perfecto de resultado."
+      },
+      {
+       "id": "mk-d42-w-2",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Why are you studying so late?",
+       "words": [
+        "that",
+        "morning.",
+        "project",
+        "finish",
+        "a",
+        "is",
+        "I",
+        "tomorrow",
+        "trying",
+        "due",
+        "am",
+        "to"
+       ],
+       "answer": "I am trying to finish a project that is due tomorrow morning.",
+       "explain": "Relativa con that + due tomorrow."
+      },
+      {
+       "id": "mk-d42-w-3",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What does the author argue?",
+       "words": [
+        "public",
+        "author",
+        "cities",
+        "should",
+        "argues",
+        "transportation.",
+        "that",
+        "The",
+        "prioritize"
+       ],
+       "answer": "The author argues that cities should prioritize public transportation.",
+       "explain": "argues that + cláusula con should."
+      },
+      {
+       "id": "mk-d42-w-4",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Is the course worth taking?",
+       "words": [
+        "you",
+        "It",
+        "that",
+        "are",
+        "to",
+        "willing",
+        "provided",
+        "work",
+        "hard.",
+        "is,"
+       ],
+       "answer": "It is, provided that you are willing to work hard.",
+       "explain": "provided that = condición."
+      },
+      {
+       "id": "mk-d42-w-5",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "How did the experiment turn out?",
+       "words": [
+        "results",
+        "were",
+        "than",
+        "we",
+        "more",
+        "anticipated.",
+        "The",
+        "promising",
+        "far",
+        "had"
+       ],
+       "answer": "The results were far more promising than we had anticipated.",
+       "explain": "far more … than + pasado perfecto."
+      },
+      {
+       "id": "mk-d42-w-6",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Who should I contact about the scholarship?",
+       "words": [
+        "the",
+        "should",
+        "speak",
+        "floor.",
+        "first",
+        "advisor",
+        "office",
+        "whose",
+        "on",
+        "the",
+        "with",
+        "is",
+        "You"
+       ],
+       "answer": "You should speak with the advisor whose office is on the first floor.",
+       "explain": "whose + sustantivo."
+      },
+      {
+       "id": "mk-d42-w-7",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Why has the museum become so popular?",
+       "words": [
+        "appeal",
+        "several",
+        "to",
+        "children.",
+        "exhibits",
+        "It",
+        "interactive",
+        "that",
+        "introduced",
+        "has"
+       ],
+       "answer": "It has introduced several interactive exhibits that appeal to children.",
+       "explain": "Present perfect + relativa."
+      },
+      {
+       "id": "mk-d42-w-8",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What would you change about your daily routine?",
+       "words": [
+        "could",
+        "up",
+        "I",
+        "would",
+        "earlier",
+        "so",
+        "I",
+        "that",
+        "before",
+        "class.",
+        "exercise",
+        "wake"
+       ],
+       "answer": "I would wake up earlier so that I could exercise before class.",
+       "explain": "so that + could."
+      },
+      {
+       "id": "mk-d42-w-9",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "Has the issue been resolved?",
+       "words": [
+        "entirely,",
+        "fixed.",
+        "main",
+        "the",
+        "Not",
+        "have",
+        "although",
+        "problems",
+        "been"
+       ],
+       "answer": "Not entirely, although the main problems have been fixed.",
+       "explain": "although + presente perfecto pasivo."
+      },
+      {
+       "id": "mk-d42-w-10",
+       "type": "order",
+       "qtype": "build-sentence",
+       "context": "What is the purpose of the survey?",
+       "words": [
+        "purpose",
+        "their",
+        "is",
+        "time.",
+        "students",
+        "find",
+        "spend",
+        "free",
+        "out",
+        "to",
+        "how",
+        "Its"
+       ],
+       "answer": "Its purpose is to find out how students spend their free time.",
+       "explain": "Its purpose is to + verbo base + wh-clause."
+      }
+     ]
+    },
+    {
+     "kind": "writing",
+     "task": "email",
+     "id": "mk-d42-w-email",
+     "title": "Write an Email",
+     "minutes": 7,
+     "minWords": 90,
+     "prompt": "**Situation.** You left your laptop in a classroom yesterday evening. When you returned, it was gone. It contains your thesis draft.\n\n**Write an email to the university's security office.** In your email:\n- Describe what happened and where.\n- Explain why recovering the laptop is urgent.\n- Provide your contact details and ask what you should do next.",
+     "checklist": [
+      "Describí qué pasó y dónde",
+      "Expliqué la urgencia",
+      "Di datos de contacto",
+      "Pregunté el siguiente paso",
+      "Tono formal"
+     ],
+     "model": "Dear Security Office,\n\nI am writing to report a missing laptop. Yesterday evening, I left it on a desk in Classroom 3.14 of the Engineering Building at about 6:30 p.m. When I returned at 8:00, it was no longer there.\n\nRecovering it is urgent because it contains the only copy of my thesis draft, which is due in two weeks. It is a silver 14-inch laptop with a blue sticker on the lid.\n\nYou can reach me at 06 1234 5678 or at elena.ruiz@student.example. Could you please tell me whether it has been handed in and what steps I should follow to file an official report?\n\nThank you for your help.\n\nSincerely,\nElena Ruiz"
+    },
+    {
+     "kind": "writing",
+     "task": "discussion",
+     "id": "mk-d42-w-disc",
+     "title": "Write for an Academic Discussion",
+     "minutes": 10,
+     "minWords": 110,
+     "prompt": "**Professor Duarte:** Some universities require students to attend all classes, while others allow students to decide. Which policy is more effective for learning?\n\n**Ines:** Mandatory attendance is better. Many students would skip classes without it, and they would fall behind.\n\n**Tomas:** I disagree. Adults should be responsible for their own learning, and some can learn more efficiently from recorded lectures.\n\n**Write a response** (≥ 110 words) with your opinion, a concession and a counterargument.",
+     "checklist": [
+      "Postura",
+      "Concesión",
+      "Contraargumento",
+      "Ejemplo",
+      "Referencia a Ines o Tomas",
+      "Vocabulario preciso"
+     ],
+     "model": "I believe that attendance should be strongly encouraged but not strictly mandatory. Ines is right that many students would skip classes if there were no consequences. In my own experience, classmates who missed the first weeks often struggled to catch up.\n\nAdmittedly, Tomas makes a valid point about autonomy. Nevertheless, a flexible approach can accommodate both views: instructors could grade participation without penalizing students who demonstrate mastery through other means, such as quizzes.\n\nTherefore, rather than compelling attendance, universities should make classes so engaging that students choose to come."
+    }
+   ]
+  },
+  {
+   "skill": "speaking",
+   "title": "Speaking",
+   "minutes": 8,
+   "what": "7 Listen and Repeat + 4 entrevistas",
+   "blocks": [
+    {
+     "kind": "speaking",
+     "task": "repeat",
+     "id": "mk-d42-s-repeat",
+     "title": "Listen and Repeat (7)",
+     "items": [
+      {
+       "text": "Please sign the attendance sheet before you leave.",
+       "audio": {
+        "file": "audio/mk-d42-r1.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "Please sign the attendance sheet before you leave."
+         }
+        ]
+       },
+       "seconds": 10
+      },
+      {
+       "text": "The bookstore is offering a discount on all textbooks this week.",
+       "audio": {
+        "file": "audio/mk-d42-r2.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "The bookstore is offering a discount on all textbooks this week."
+         }
+        ]
+       },
+       "seconds": 11
+      },
+      {
+       "text": "Students who wish to apply for housing must complete the online form.",
+       "audio": {
+        "file": "audio/mk-d42-r3.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "Students who wish to apply for housing must complete the online form."
+         }
+        ]
+       },
+       "seconds": 12
+      },
+      {
+       "text": "The committee will review all applications and notify candidates by the end of March.",
+       "audio": {
+        "file": "audio/mk-d42-r4.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "The committee will review all applications and notify candidates by the end of March."
+         }
+        ]
+       },
+       "seconds": 12
+      },
+      {
+       "text": "If you experience any technical difficulties during the exam, raise your hand immediately.",
+       "audio": {
+        "file": "audio/mk-d42-r5.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "If you experience any technical difficulties during the exam, raise your hand immediately."
+         }
+        ]
+       },
+       "seconds": 12
+      },
+      {
+       "text": "The new student center, which opened last month, includes study spaces, a café, and a fitness room.",
+       "audio": {
+        "file": "audio/mk-d42-r6.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "The new student center, which opened last month, includes study spaces, a café, and a fitness room."
+         }
+        ]
+       },
+       "seconds": 13
+      },
+      {
+       "text": "Although the course is demanding, most students find that the skills they acquire are valuable in their careers.",
+       "audio": {
+        "file": "audio/mk-d42-r7.mp3",
+        "segments": [
+         {
+          "voice": "am_adam",
+          "text": "Although the course is demanding, most students find that the skills they acquire are valuable in their careers."
+         }
+        ]
+       },
+       "seconds": 14
+      }
+     ]
+    },
+    {
+     "kind": "speaking",
+     "task": "interview",
+     "id": "mk-d42-s-interview",
+     "title": "Take an Interview",
+     "seconds": 45,
+     "prep": 0,
+     "questions": [
+      {
+       "q": "What qualities do you think are most important for success in graduate studies?",
+       "audio": {
+        "file": "audio/mk-d42-i1.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "What qualities do you think are most important for success in graduate studies?"
+         }
+        ]
+       },
+       "model": "I think discipline and curiosity are the most important. Discipline helps you keep a steady pace, while curiosity keeps you engaged with difficult questions. For example, a friend of mine finished her thesis early because she studied a little every day and always asked why."
+      },
+      {
+       "q": "Do you prefer to plan everything in advance or to be flexible? Explain.",
+       "audio": {
+        "file": "audio/mk-d42-i2.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "Do you prefer to plan everything in advance or to be flexible? Explain."
+         }
+        ]
+       },
+       "model": "I prefer to plan the important things and stay flexible about details. A clear plan reduces stress, but life changes. For instance, I always plan my study schedule, yet I leave one free afternoon each week for unexpected tasks."
+      },
+      {
+       "q": "How do you think social media has changed the way people communicate?",
+       "audio": {
+        "file": "audio/mk-d42-i3.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "How do you think social media has changed the way people communicate?"
+         }
+        ]
+       },
+       "model": "Social media has made communication faster and more global, but also more superficial. For example, I can chat with a friend abroad in seconds, yet we talk less deeply than before. So I try to combine messages with regular video calls."
+      },
+      {
+       "q": "If you could change one rule at your university, which would it be?",
+       "audio": {
+        "file": "audio/mk-d42-i4.mp3",
+        "segments": [
+         {
+          "voice": "bf_alice",
+          "text": "If you could change one rule at your university, which would it be?"
+         }
+        ]
+       },
+       "model": "I would extend the library's opening hours during exams. Many students study late, and there are few quiet places at night. For instance, last term I had to study in a noisy cafeteria because the library closed at ten."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

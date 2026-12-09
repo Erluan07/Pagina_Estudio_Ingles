@@ -1,0 +1,170 @@
+{
+ "n": 47,
+ "objectives": [
+  "Usar condicionales formales (Should there be…, Had I known…).",
+  "Estructurar una petición con alternativa flexible.",
+  "Mantener un registro formal sin contracciones."
+ ],
+ "vocab": {
+  "theme": "Fórmulas de cortesía formal",
+  "words": [
+   [
+    "I would be grateful if",
+    "phrase",
+    "very polite request",
+    "le agradecería que",
+    "I would be grateful if you could help."
+   ],
+   [
+    "should there be",
+    "phrase",
+    "formal \"if there is\"",
+    "en caso de que haya",
+    "Should there be any problem, call us."
+   ],
+   [
+    "be willing to",
+    "phrase",
+    "to be ready to do",
+    "estar dispuesto a",
+    "I am willing to attend."
+   ],
+   [
+    "at your earliest convenience",
+    "phrase",
+    "as soon as it suits you",
+    "a la mayor brevedad",
+    "Reply at your earliest convenience."
+   ],
+   [
+    "kindly",
+    "adv",
+    "politely (in requests)",
+    "amablemente",
+    "Kindly confirm receipt."
+   ],
+   [
+    "further information",
+    "noun",
+    "more details",
+    "más información",
+    "Contact us for further information."
+   ],
+   [
+    "consideration",
+    "noun",
+    "careful thought",
+    "consideración",
+    "Thank you for your consideration."
+   ],
+   [
+    "flexible",
+    "adj",
+    "able to adapt",
+    "flexible",
+    "I am flexible on dates."
+   ],
+   [
+    "alternative",
+    "noun",
+    "another possible option",
+    "alternativa",
+    "Offer an alternative."
+   ],
+   [
+    "accommodate",
+    "verb",
+    "to make space or adjust for",
+    "acomodar",
+    "We cannot accommodate everyone."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d47.md",
+ "videos": {
+  "ids": [
+   "w-email-guide"
+  ],
+  "search": "TOEFL email formal polite request conditional"
+ },
+ "practice": [
+  {
+   "kind": "writing",
+   "task": "email",
+   "id": "d47-p1",
+   "title": "Email: pedir un cambio de grupo de laboratorio",
+   "minutes": 12,
+   "minWords": 100,
+   "prompt": "**Situation.** You are enrolled in a chemistry lab group that meets on Tuesday mornings, but you have just been offered a part-time job that requires you to work on Tuesday mornings. The lab also offers a Thursday afternoon group.\n\n**Write an email to the lab coordinator, Dr. Moreau.** In your email:\n- Explain your situation and why you need to change groups.\n- Ask politely whether there is space in the Thursday group.\n- Offer a flexible solution if the Thursday group is full.",
+   "vocab": "- *I would be grateful if you could… / Would it be possible to…?*\n- *Should there be no space, I would be willing to…*\n- *Had I known earlier, I would have… (formal)* · *I would appreciate it if…*\n- *Please let me know if you require any further information.*",
+   "template": "1. **Saludo** · 2. **Propósito** (*I am writing to ask whether…*) · 3. **Situación** · 4. **Petición cortés** · 5. **Alternativa flexible** (*Should there be no space…*) · 6. **Cierre**",
+   "checklist": [
+    "Condicional o fórmula cortés en la petición (would, could, I would appreciate it if…)",
+    "Una oración condicional formal (Should there be…, If it were possible…)",
+    "Ofrecí una alternativa",
+    "Registro formal (sin contracciones)",
+    "Tres bloques claros"
+   ],
+   "model": "Dear Dr. Moreau,\n\nI am writing to ask whether it would be possible to move from the Tuesday morning lab group to the Thursday afternoon group. I have recently been offered a part-time job that requires me to work on Tuesday mornings, and I would not like to miss any laboratory sessions.\n\nI would be grateful if you could let me know whether there is space in the Thursday group. Should there be no space, I would be willing to attend an additional session at a different time, if that could be arranged.\n\nPlease let me know if you require any further information. Thank you very much for your time and consideration.\n\nKind regards,\nCarlos Mendes",
+   "modelNotes": "**Gramática de cortesía en el modelo:** *would it be possible to…, I would be grateful if you could…, Should there be no space, I would be willing to…* (inversión formal en lugar de *If there is no space*)."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d47-q1",
+   "type": "mcq",
+   "qtype": "register",
+   "q": "Which is the most formal way to say \"If there is no space\"?",
+   "options": [
+    "Should there be no space",
+    "If there not space",
+    "If no space is",
+    "When no space"
+   ],
+   "answer": 0,
+   "explain": "Inversión formal: Should there be…"
+  },
+  {
+   "id": "d47-q2",
+   "type": "mcq",
+   "qtype": "register",
+   "q": "Choose the most polite request.",
+   "options": [
+    "I would appreciate it if you could review my request.",
+    "Review my request now.",
+    "You must review my request.",
+    "I want a review."
+   ],
+   "answer": 0,
+   "explain": "I would appreciate it if… es muy cortés."
+  },
+  {
+   "id": "d47-q3",
+   "type": "mcq",
+   "qtype": "grammar",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "Had I known earlier, I would have contacted you.",
+    "If I knew earlier I will contact you.",
+    "Had I knew earlier, I would contact you.",
+    "I would had contacted you earlier."
+   ],
+   "answer": 0,
+   "explain": "Tercer condicional invertido formal."
+  },
+  {
+   "id": "d47-q4",
+   "type": "mcq",
+   "qtype": "register",
+   "q": "Which closing is the best?",
+   "options": [
+    "Thank you very much for your time and consideration.",
+    "Thx a lot.",
+    "Bye.",
+    "See you soon, mate."
+   ],
+   "answer": 0,
+   "explain": "Cierre formal."
+  }
+ ]
+}
