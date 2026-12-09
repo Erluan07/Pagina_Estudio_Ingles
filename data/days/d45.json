@@ -1,0 +1,480 @@
+{
+ "n": 45,
+ "objectives": [
+  "Practicar Listening con una sola reproducción real.",
+  "Tomar notas en tiempo real sin quedarte atrás.",
+  "Gestionar un detalle perdido sin perder lo siguiente."
+ ],
+ "vocab": {
+  "theme": "Medicina y ética",
+  "words": [
+   [
+    "nocebo",
+    "noun",
+    "a harmless treatment causing negative effects due to expectation",
+    "nocebo",
+    "The nocebo effect is real."
+   ],
+   [
+    "symptom",
+    "noun",
+    "a sign of illness",
+    "síntoma",
+    "Headache is a common symptom."
+   ],
+   [
+    "warn",
+    "verb",
+    "to tell of a danger",
+    "advertir",
+    "Patients are warned about side effects."
+   ],
+   [
+    "side effect",
+    "noun",
+    "an unwanted effect of a medicine",
+    "efecto secundario",
+    "Common side effects."
+   ],
+   [
+    "ethical",
+    "adj",
+    "related to moral principles",
+    "ético",
+    "An ethical dilemma."
+   ],
+   [
+    "trigger",
+    "verb",
+    "to cause to start",
+    "desencadenar",
+    "Warnings may trigger symptoms."
+   ],
+   [
+    "frame",
+    "verb",
+    "to present in a certain way",
+    "enmarcar",
+    "Doctors frame information carefully."
+   ],
+   [
+    "proportion",
+    "noun",
+    "a part of a whole",
+    "proporción",
+    "A small proportion of patients."
+   ],
+   [
+    "neutral",
+    "adj",
+    "not taking a side",
+    "neutral",
+    "Words are not neutral."
+   ],
+   [
+    "responsibility",
+    "noun",
+    "a duty",
+    "responsabilidad",
+    "A professional responsibility."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d45.md",
+ "videos": {
+  "ids": [
+   "l-notes-toefl"
+  ],
+  "search": "TOEFL listening single play practice note taking speed"
+ },
+ "practice": [
+  {
+   "kind": "questions",
+   "id": "d45-p1",
+   "title": "Listen and Choose a Response (6) — una sola escucha",
+   "minutes": 6,
+   "intro": "Esta vez **solo puedes escuchar una vez** cada audio.",
+   "items": [
+    {
+     "id": "d45-c1",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Good idea. Why don't we meet tomorrow to divide the tasks?",
+      "Projects are planned.",
+      "Earlier is not later.",
+      "I started the engine."
+     ],
+     "answer": 0,
+     "explain": "Propuesta → aceptación con acción.",
+     "audio": {
+      "file": "audio/d45-c1.mp3",
+      "segments": [
+       {
+        "voice": "af_nicole",
+        "text": "I think we should start the group project earlier than planned."
+       }
+      ]
+     }
+    },
+    {
+     "id": "d45-c2",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Shuttles are small.",
+      "It leaves in about ten minutes from the main entrance.",
+      "Next is after this.",
+      "I left my key."
+     ],
+     "answer": 1,
+     "explain": "Pregunta de horario → dato.",
+     "audio": {
+      "file": "audio/d45-c2.mp3",
+      "segments": [
+       {
+        "voice": "am_michael",
+        "text": "Could you tell me when the next shuttle leaves?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d45-c3",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Thursday is Thor's day.",
+      "I like groups.",
+      "I'd love to, but I have a lab until six. Could we meet afterward?",
+      "Study is a verb."
+     ],
+     "answer": 2,
+     "explain": "Invitación → aceptar con condición.",
+     "audio": {
+      "file": "audio/d45-c3.mp3",
+      "segments": [
+       {
+        "voice": "bf_isabella",
+        "text": "Would you like to join our study group on Thursday?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d45-c4",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Books are heavy.",
+      "I requested a chair.",
+      "Currently is now.",
+      "Could you tell me when it's expected to be back?"
+     ],
+     "answer": 3,
+     "explain": "Mala noticia → pregunta de seguimiento.",
+     "audio": {
+      "file": "audio/d45-c4.mp3",
+      "segments": [
+       {
+        "voice": "bm_george",
+        "text": "I'm afraid the book you requested is currently unavailable."
+       }
+      ]
+     }
+    },
+    {
+     "id": "d45-c5",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Maybe add a slide with data to support your main point.",
+      "Presentations are gifts.",
+      "Suggestions are questions.",
+      "Improving is moving."
+     ],
+     "answer": 0,
+     "explain": "Pide sugerencias → sugerencia concreta.",
+     "audio": {
+      "file": "audio/d45-c5.mp3",
+      "segments": [
+       {
+        "voice": "af_river",
+        "text": "Do you have any suggestions for improving my presentation?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d45-c6",
+     "type": "mcq",
+     "qtype": "choose-response",
+     "q": "Listen and choose the best response.",
+     "options": [
+      "Hardest is a rock.",
+      "I know. Fortunately, the professor said she would curve the grades.",
+      "Exams are taken by trains.",
+      "Ever is never."
+     ],
+     "answer": 1,
+     "explain": "Comentario → empatía y dato.",
+     "audio": {
+      "file": "audio/d45-c6.mp3",
+      "segments": [
+       {
+        "voice": "am_adam",
+        "text": "That was the hardest exam I've ever taken."
+       }
+      ]
+     }
+    }
+   ],
+   "maxPlays": 1
+  },
+  {
+   "kind": "listening",
+   "id": "d45-p2",
+   "title": "Conversación — una sola escucha",
+   "minutes": 6,
+   "audio": {
+    "file": "audio/d45-conv.mp3",
+    "segments": [
+     {
+      "voice": "af_heart",
+      "who": "Student",
+      "text": "Hello, I'd like to renew my library card. It expires at the end of this month."
+     },
+     {
+      "voice": "am_adam",
+      "who": "Librarian",
+      "text": "Of course. May I see your student ID? And do you have any outstanding fines?"
+     },
+     {
+      "voice": "af_heart",
+      "who": "Student",
+      "text": "I think I returned everything, but one book was a few days late."
+     },
+     {
+      "voice": "am_adam",
+      "who": "Librarian",
+      "text": "I see a small fine of two euros. You can pay it here, and then I'll renew your card for another year."
+     },
+     {
+      "voice": "af_heart",
+      "who": "Student",
+      "text": "Great. Do I need to fill out a form?"
+     },
+     {
+      "voice": "am_adam",
+      "who": "Librarian",
+      "text": "No, the renewal is automatic once the fine is paid. You'll also receive a confirmation email."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "d45-cv1",
+     "type": "mcq",
+     "qtype": "speaker-purpose",
+     "q": "Why does the student visit the library?",
+     "options": [
+      "To renew a library card",
+      "To return a book",
+      "To borrow a laptop",
+      "To report a loss"
+     ],
+     "answer": 0,
+     "explain": "Renovar el carné."
+    },
+    {
+     "id": "d45-cv2",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What problem does the librarian find?",
+     "options": [
+      "A small fine",
+      "A missing book",
+      "An expired ID",
+      "A lost card"
+     ],
+     "answer": 0,
+     "explain": "Multa de dos euros."
+    },
+    {
+     "id": "d45-cv3",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What must the student do before renewal?",
+     "options": [
+      "Pay the fine",
+      "Fill out a form",
+      "Return all books again",
+      "Take a test"
+     ],
+     "answer": 0,
+     "explain": "Pagar la multa."
+    },
+    {
+     "id": "d45-cv4",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about the renewal process?",
+     "options": [
+      "It is simple once the fine is paid",
+      "It takes weeks",
+      "It requires a manager",
+      "It costs extra"
+     ],
+     "answer": 0,
+     "explain": "Es automática tras el pago."
+    }
+   ],
+   "maxPlays": 1
+  },
+  {
+   "kind": "listening",
+   "id": "d45-p3",
+   "title": "Charla: el efecto nocebo — una sola escucha",
+   "minutes": 8,
+   "audio": {
+    "file": "audio/d45-talk.mp3",
+    "segments": [
+     {
+      "voice": "bf_emma",
+      "text": "Today we'll talk about a phenomenon called the placebo's cousin, the nocebo effect. A nocebo occurs when a harmless treatment causes negative symptoms simply because the patient expects harm. In one study, participants who were warned that a sugar pill might cause headaches reported more headaches than those who received no warning."
+     },
+     {
+      "voice": "bf_emma",
+      "text": "This has important ethical implications. Doctors must inform patients about possible side effects, yet detailed warnings can themselves trigger those effects. Researchers are exploring how to communicate risks honestly without raising unnecessary fear, for example by emphasizing the proportion of patients who experience no problems."
+     },
+     {
+      "voice": "bf_emma",
+      "text": "In short, words are not neutral. The way a doctor frames information can change how a patient feels, and that responsibility is as real as the choice of medication."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "d45-l1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the talk mainly about?",
+     "options": [
+      "How expecting harm can cause negative symptoms and what it means for medicine",
+      "The history of sugar pills",
+      "How to cure headaches",
+      "Why doctors avoid warnings"
+     ],
+     "answer": 0,
+     "explain": "Efecto nocebo."
+    },
+    {
+     "id": "d45-l2",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What happened in the study mentioned?",
+     "options": [
+      "Warned participants reported more headaches",
+      "Everyone had headaches",
+      "No one reported symptoms",
+      "Participants stopped the study"
+     ],
+     "answer": 0,
+     "explain": "Mayor número de dolores de cabeza con advertencia."
+    },
+    {
+     "id": "d45-l3",
+     "type": "mcq",
+     "qtype": "organization",
+     "q": "Why does the professor mention the proportion of patients who experience no problems?",
+     "options": [
+      "As a way to communicate risk without raising fear",
+      "To criticize doctors",
+      "To describe a medicine",
+      "To define nocebo"
+     ],
+     "answer": 0,
+     "explain": "Estrategia de comunicación."
+    },
+    {
+     "id": "d45-l4",
+     "type": "mcq",
+     "qtype": "attitude",
+     "q": "What is the professor's attitude in the last paragraph?",
+     "options": [
+      "Serious and emphasizing responsibility",
+      "Humorous",
+      "Indifferent",
+      "Confused"
+     ],
+     "answer": 0,
+     "explain": "«that responsibility is as real…»."
+    },
+    {
+     "id": "d45-l5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What would the professor most likely recommend to doctors?",
+     "options": [
+      "Frame risk information carefully and honestly",
+      "Hide all side effects",
+      "Avoid talking to patients",
+      "Use only placebos"
+     ],
+     "answer": 0,
+     "explain": "Comunicar con cuidado y honestidad."
+    }
+   ],
+   "maxPlays": 1
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d45-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Listening in the real exam is played",
+   "options": [
+    "once",
+    "twice",
+    "as many times as you want",
+    "only with transcript"
+   ],
+   "answer": 0,
+   "explain": "Una sola vez; por eso hoy se limita a una reproducción."
+  },
+  {
+   "id": "d45-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "The best time to read the questions is",
+   "options": [
+    "before the audio if they are shown, otherwise right after",
+    "never",
+    "after leaving the room",
+    "halfway"
+   ],
+   "answer": 0,
+   "explain": "Adapta el método a lo que muestre la pantalla."
+  },
+  {
+   "id": "d45-q3",
+   "type": "mcq",
+   "qtype": "note-taking",
+   "q": "You miss a detail. The best reaction is to",
+   "options": [
+    "guess from context and focus on the next part",
+    "stop listening",
+    "think about it for a minute",
+    "replay"
+   ],
+   "answer": 0,
+   "explain": "No hay vuelta atrás."
+  }
+ ]
+}

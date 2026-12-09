@@ -1,0 +1,239 @@
+{
+ "n": 46,
+ "objectives": [
+  "Repetir siete oraciones con el ritmo y el tiempo del examen.",
+  "Usar la estructura sintáctica (Although…, Because of…) como ancla de memoria.",
+  "Reducir las pausas entre chunks."
+ ],
+ "vocab": {
+  "theme": "Vocabulario de eventos y congresos",
+  "words": [
+   [
+    "abstract",
+    "noun",
+    "a short summary of a paper",
+    "resumen",
+    "Submit your abstract by March."
+   ],
+   [
+    "participant",
+    "noun",
+    "a person who takes part",
+    "participante",
+    "Participants must register."
+   ],
+   [
+    "prerequisite",
+    "noun",
+    "a requirement that must come first",
+    "requisito previo",
+    "Statistics is a prerequisite."
+   ],
+   [
+    "enroll",
+    "verb",
+    "to register officially",
+    "matricularse",
+    "Students enroll in September."
+   ],
+   [
+    "maintenance",
+    "noun",
+    "work to keep something in good condition",
+    "mantenimiento",
+    "Maintenance work continues."
+   ],
+   [
+    "guest speaker",
+    "noun",
+    "an invited lecturer",
+    "ponente invitado",
+    "The guest speaker arrived early."
+   ],
+   [
+    "storage",
+    "noun",
+    "the act of keeping something",
+    "almacenamiento",
+    "Energy storage."
+   ],
+   [
+    "draw conclusions",
+    "phrase",
+    "to reach a decision from evidence",
+    "extraer conclusiones",
+    "It is too early to draw conclusions."
+   ],
+   [
+    "emphasize",
+    "verb",
+    "to give special importance",
+    "enfatizar",
+    "Researchers emphasize caution."
+   ],
+   [
+    "without further approval",
+    "phrase",
+    "with no additional permission",
+    "sin más aprobación",
+    "Enroll without further approval."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d46.md",
+ "videos": {
+  "ids": [
+   "s-repeat-train",
+   "s-repeat-3ways"
+  ],
+  "search": "TOEFL Listen and Repeat exam speed sentences"
+ },
+ "practice": [
+  {
+   "kind": "speaking",
+   "task": "repeat",
+   "id": "d46-p1",
+   "title": "Listen and Repeat · velocidad de examen (7 oraciones)",
+   "minutes": 20,
+   "maxPlays": 1,
+   "intro": "**Una sola escucha** por oración y sin preparación, como en el examen. Califícate con honestidad.",
+   "items": [
+    {
+     "text": "Please remember to switch off your mobile phones.",
+     "audio": {
+      "file": "audio/d46-r1.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Please remember to switch off your mobile phones."
+       }
+      ]
+     },
+     "seconds": 10
+    },
+    {
+     "text": "The registration desk opens at eight thirty tomorrow morning.",
+     "audio": {
+      "file": "audio/d46-r2.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "The registration desk opens at eight thirty tomorrow morning."
+       }
+      ]
+     },
+     "seconds": 11
+    },
+    {
+     "text": "Participants are required to submit their abstracts by the fifteenth of March.",
+     "audio": {
+      "file": "audio/d46-r3.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Participants are required to submit their abstracts by the fifteenth of March."
+       }
+      ]
+     },
+     "seconds": 12
+    },
+    {
+     "text": "The guest speaker will focus on recent developments in renewable energy storage.",
+     "audio": {
+      "file": "audio/d46-r4.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "The guest speaker will focus on recent developments in renewable energy storage."
+       }
+      ]
+     },
+     "seconds": 12
+    },
+    {
+     "text": "Because of unexpected maintenance work, the north entrance of the library will remain closed until Friday.",
+     "audio": {
+      "file": "audio/d46-r5.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Because of unexpected maintenance work, the north entrance of the library will remain closed until Friday."
+       }
+      ]
+     },
+     "seconds": 13
+    },
+    {
+     "text": "Students who have completed the prerequisite courses may enroll in the advanced seminar without further approval.",
+     "audio": {
+      "file": "audio/d46-r6.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Students who have completed the prerequisite courses may enroll in the advanced seminar without further approval."
+       }
+      ]
+     },
+     "seconds": 13
+    },
+    {
+     "text": "Although the experiment produced promising results, the researchers emphasize that further studies are necessary before any conclusions can be drawn.",
+     "audio": {
+      "file": "audio/d46-r7.mp3",
+      "segments": [
+       {
+        "voice": "af_bella",
+        "text": "Although the experiment produced promising results, the researchers emphasize that further studies are necessary before any conclusions can be drawn."
+       }
+      ]
+     },
+     "seconds": 14
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d46-q1",
+   "type": "mcq",
+   "qtype": "pronunciation",
+   "q": "In \"Participants are required to submit their abstracts\", which word carries the strongest stress?",
+   "options": [
+    "participants",
+    "are",
+    "to",
+    "their"
+   ],
+   "answer": 0,
+   "explain": "Sustantivos y verbos de contenido llevan el acento (PARticipants, reQUIRED, subMIT, ABstracts)."
+  },
+  {
+   "id": "d46-q2",
+   "type": "mcq",
+   "qtype": "pronunciation",
+   "q": "Linking: \"submit their\" often sounds like",
+   "options": [
+    "submi-their",
+    "sub-mit-their (with a long pause)",
+    "submitt-heir",
+    "submit-ear"
+   ],
+   "answer": 0,
+   "explain": "El inglés une consonante final + vocal siguiente (submit their → submi-their)."
+  },
+  {
+   "id": "d46-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "In long sentences the best memory aid is to",
+   "options": [
+    "keep the structure (Although…, researchers emphasize…) in mind",
+    "memorize every word",
+    "translate",
+    "repeat only nouns"
+   ],
+   "answer": 0,
+   "explain": "La estructura sintáctica guía la memoria."
+  }
+ ]
+}

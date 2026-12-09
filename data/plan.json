@@ -483,7 +483,7 @@
    "title": "Notas y resumen oral de una charla",
    "focus": "Convertir notas en un resumen oral de 45 segundos.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 37,
@@ -496,7 +496,7 @@
    "title": "Pasajes de ciencias de la vida",
    "focus": "Procesos biológicos, clasificaciones y secuencias.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 38,
@@ -509,7 +509,7 @@
    "title": "Academic Discussion III: vocabulario preciso",
    "focus": "Reemplazar palabras vagas por vocabulario académico preciso.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 39,
@@ -522,7 +522,7 @@
    "title": "Interview IV: fluidez sin muletillas",
    "focus": "Reducir «eh/um», usar pausas estratégicas y conectores orales.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 40,
@@ -535,7 +535,7 @@
    "title": "Charla con ejemplos y analogías",
    "focus": "Entender para qué se usa un ejemplo o una analogía.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 41,
@@ -548,7 +548,7 @@
    "title": "Historia y arte: inferencias avanzadas",
    "focus": "Inferir causas, actitudes y consecuencias en textos históricos.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 42,
@@ -561,9 +561,9 @@
    "title": "Simulacro largo 3",
    "focus": "Tercer simulacro cronometrado.",
    "minutes": 120,
-   "status": "skeleton",
+   "status": "full",
    "mock": "d42",
-   "mockReady": false
+   "mockReady": true
   },
   {
    "n": 43,
@@ -576,7 +576,7 @@
    "title": "Build a Sentence IV: velocidad",
    "focus": "Resolver tareas Build a Sentence contra reloj.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 44,
@@ -589,7 +589,7 @@
    "title": "Reading cronometrado: ritmo por tarea",
    "focus": "Distribuir el tiempo entre Complete the Words, Daily Life y académico.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 45,
@@ -602,7 +602,7 @@
    "title": "Listening cronometrado: una sola escucha",
    "focus": "Practicar con una sola reproducción y notas rápidas.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 46,
@@ -615,7 +615,7 @@
    "title": "Listen and Repeat III: velocidad de examen",
    "focus": "Series de siete oraciones con tiempo de examen.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 47,
@@ -628,7 +628,7 @@
    "title": "Email IV: gramática de cortesía",
    "focus": "Modales, condicionales y fórmulas corteses.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 48,
@@ -641,7 +641,7 @@
    "title": "Interview V: temas del campus",
    "focus": "Preguntas típicas sobre vida universitaria, estudios y planes.",
    "minutes": 90,
-   "status": "skeleton"
+   "status": "full"
   },
   {
    "n": 49,
@@ -654,9 +654,9 @@
    "title": "Repaso semanal + mini-simulacro 4",
    "focus": "Repaso espaciado y mini-simulacro.",
    "minutes": 75,
-   "status": "skeleton",
+   "status": "full",
    "mock": "d49",
-   "mockReady": false
+   "mockReady": true
   },
   {
    "n": 50,

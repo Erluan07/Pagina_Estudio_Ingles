@@ -1,0 +1,92 @@
+{
+ "n": 42,
+ "objectives": [
+  "Simulacro con proporciones oficiales: 30 huecos, 15 respuestas cortas, 10 Build a Sentence, 7 Listen and Repeat y 4 entrevistas.",
+  "Comparar con los simulacros 14, 21, 28 y 35.",
+  "Elegir las prioridades de la fase de práctica integrada."
+ ],
+ "vocab": {
+  "theme": "Colocaciones académicas de repaso (3)",
+  "words": [
+   [
+    "pose a threat",
+    "phrase",
+    "to be a danger",
+    "suponer una amenaza",
+    "Plastic poses a threat to wildlife."
+   ],
+   [
+    "reach a consensus",
+    "phrase",
+    "to agree as a group",
+    "llegar a un consenso",
+    "Experts reached a consensus."
+   ],
+   [
+    "gain insight into",
+    "phrase",
+    "to understand better",
+    "comprender mejor",
+    "The study gains insight into sleep."
+   ],
+   [
+    "lay the foundations",
+    "phrase",
+    "to prepare the basis",
+    "sentar las bases",
+    "This work lays the foundations."
+   ],
+   [
+    "in the long run",
+    "phrase",
+    "over a long period",
+    "a la larga",
+    "In the long run, it saves money."
+   ],
+   [
+    "take for granted",
+    "phrase",
+    "to assume without question",
+    "dar por sentado",
+    "Do not take access for granted."
+   ],
+   [
+    "shed doubt on",
+    "phrase",
+    "to make less certain",
+    "poner en duda",
+    "New data shed doubt on the theory."
+   ],
+   [
+    "run counter to",
+    "phrase",
+    "to contradict",
+    "ir en contra de",
+    "This runs counter to earlier findings."
+   ],
+   [
+    "with the exception of",
+    "phrase",
+    "except for",
+    "con la excepción de",
+    "All agreed, with the exception of one."
+   ],
+   [
+    "be prone to",
+    "phrase",
+    "to tend to suffer from",
+    "ser propenso a",
+    "Old bridges are prone to cracks."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d42.md",
+ "videos": {
+  "ids": [
+   "s-full"
+  ],
+  "search": "TOEFL iBT 2026 full practice test timed"
+ },
+ "practice": [],
+ "quiz": []
+}

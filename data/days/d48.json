@@ -1,0 +1,212 @@
+{
+ "n": 48,
+ "objectives": [
+  "Responder preguntas típicas de vida universitaria con ejemplos propios.",
+  "Preparar un banco de 3 historias reutilizables.",
+  "Usar vocabulario de campus con precisión."
+ ],
+ "vocab": {
+  "theme": "Vida universitaria",
+  "words": [
+   [
+    "workload",
+    "noun",
+    "the amount of work to do",
+    "carga de trabajo",
+    "The workload is heavy."
+   ],
+   [
+    "overwhelmed",
+    "adj",
+    "feeling unable to cope",
+    "abrumado",
+    "Students feel overwhelmed."
+   ],
+   [
+    "counseling",
+    "noun",
+    "professional advice for personal problems",
+    "asesoramiento",
+    "Counseling services."
+   ],
+   [
+    "extracurricular",
+    "adj",
+    "outside the regular curriculum",
+    "extracurricular",
+    "Extracurricular activities."
+   ],
+   [
+    "from scratch",
+    "phrase",
+    "from the very beginning",
+    "desde cero",
+    "Build a network from scratch."
+   ],
+   [
+    "adapt",
+    "verb",
+    "to adjust to new conditions",
+    "adaptarse",
+    "Adapt to a new city."
+   ],
+   [
+    "convenient",
+    "adj",
+    "easy and suitable",
+    "conveniente",
+    "Living on campus is convenient."
+   ],
+   [
+    "privacy",
+    "noun",
+    "freedom from observation",
+    "privacidad",
+    "An apartment offers privacy."
+   ],
+   [
+    "debating society",
+    "noun",
+    "a club for formal debates",
+    "club de debate",
+    "She joined a debating society."
+   ],
+   [
+    "confidence",
+    "noun",
+    "belief in oneself",
+    "confianza",
+    "Confidence to present."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d48.md",
+ "videos": {
+  "ids": [
+   "s-interview",
+   "s-interview-guide"
+  ],
+  "search": "TOEFL Take an Interview campus life questions"
+ },
+ "practice": [
+  {
+   "kind": "speaking",
+   "task": "interview",
+   "id": "d48-p1",
+   "title": "Take an Interview V: temas del campus",
+   "minutes": 25,
+   "seconds": 45,
+   "prep": 0,
+   "intro": "Temas muy probables en el examen: vida universitaria, estudio, alojamiento, actividades. Prepara **frases flexibles** que sirvan para cualquier pregunta.",
+   "questions": [
+    {
+     "q": "What is the most challenging part of adapting to a new university or city?",
+     "audio": {
+      "file": "audio/d48-q1.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "What is the most challenging part of adapting to a new university or city?"
+       }
+      ]
+     },
+     "model": "For me, the most challenging part is building a social network from scratch. At first, everything feels unfamiliar. To overcome this, I join student clubs and attend events, which helps me meet people quickly. For example, in my last city I joined a hiking group and made friends within a month.",
+     "hint": "Postura → razón → ejemplo personal (o plausible) → cierre."
+    },
+    {
+     "q": "How should universities support students who feel overwhelmed by their workload?",
+     "audio": {
+      "file": "audio/d48-q2.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "How should universities support students who feel overwhelmed by their workload?"
+       }
+      ]
+     },
+     "model": "Universities should offer counseling and flexible deadlines, because stress affects performance. Another option is workshops on time management. For instance, a university I know runs weekly study-skills sessions, and students say they feel much more in control.",
+     "hint": "Postura → razón → ejemplo personal (o plausible) → cierre."
+    },
+    {
+     "q": "Some students prefer living on campus, while others prefer off campus. Which would you choose?",
+     "audio": {
+      "file": "audio/d48-q3.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "Some students prefer living on campus, while others prefer off campus. Which would you choose?"
+       }
+      ]
+     },
+     "model": "I would choose living on campus at first, because it is convenient and social. Later, I might prefer an apartment for more privacy. For example, living near the library would let me study late without worrying about transport.",
+     "hint": "Postura → razón → ejemplo personal (o plausible) → cierre."
+    },
+    {
+     "q": "What extracurricular activity would you like to try at university, and why?",
+     "audio": {
+      "file": "audio/d48-q4.mp3",
+      "segments": [
+       {
+        "voice": "af_kore",
+        "text": "What extracurricular activity would you like to try at university, and why?"
+       }
+      ]
+     },
+     "model": "I would like to try a debating society, because it develops public speaking and critical thinking. These are skills that help in any career. For example, a senior student told me that debating gave her the confidence to present her thesis.",
+     "hint": "Postura → razón → ejemplo personal (o plausible) → cierre."
+    }
+   ],
+   "checklist": [
+    "Postura clara en la primera frase",
+    "Razón y ejemplo",
+    "Vocabulario de campus preciso (workload, deadline, extracurricular)",
+    "Ritmo constante sin pausas largas",
+    "Cierre breve"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d48-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Campus-life questions are best answered with",
+   "options": [
+    "personal, specific examples",
+    "abstract theory only",
+    "a list of statistics",
+    "no examples"
+   ],
+   "answer": 0,
+   "explain": "Ejemplos personales o plausibles."
+  },
+  {
+   "id": "d48-q2",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "\"workload\" means",
+   "options": [
+    "the amount of work to be done",
+    "a heavy bag",
+    "a deadline",
+    "a holiday"
+   ],
+   "answer": 0,
+   "explain": "workload = carga de trabajo."
+  },
+  {
+   "id": "d48-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "A good closing sentence in a 45-second answer",
+   "options": [
+    "briefly restates your position",
+    "introduces a new topic",
+    "apologizes",
+    "asks the interviewer a question"
+   ],
+   "answer": 0,
+   "explain": "Cierre breve que refuerce la postura."
+  }
+ ]
+}

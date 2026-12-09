@@ -386,6 +386,217 @@
    "am_michael"
   ]
  },
+ "audio/d36-talk.mp3": {
+  "hash": "07ff563db845e22e",
+  "seconds": 54.5,
+  "voices": [
+   "af_sarah"
+  ]
+ },
+ "audio/d39-q1.mp3": {
+  "hash": "1f3350325bf4785e",
+  "seconds": 3.1,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/d39-q2.mp3": {
+  "hash": "1ce7f6ada22b0681",
+  "seconds": 5.1,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/d39-q3.mp3": {
+  "hash": "866ee832480753e5",
+  "seconds": 3.9,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/d39-q4.mp3": {
+  "hash": "63ef0eac44c868f5",
+  "seconds": 3.6,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/d40-c1.mp3": {
+  "hash": "236a464a57d85ee5",
+  "seconds": 2.7,
+  "voices": [
+   "af_jessica"
+  ]
+ },
+ "audio/d40-c2.mp3": {
+  "hash": "c97a9d2776fbbad8",
+  "seconds": 2.9,
+  "voices": [
+   "bm_lewis"
+  ]
+ },
+ "audio/d40-c3.mp3": {
+  "hash": "33a04d39fce64873",
+  "seconds": 4.4,
+  "voices": [
+   "af_kore"
+  ]
+ },
+ "audio/d40-c4.mp3": {
+  "hash": "d18081f32a90bf28",
+  "seconds": 3.1,
+  "voices": [
+   "am_michael"
+  ]
+ },
+ "audio/d40-r1.mp3": {
+  "hash": "89dfa3f99d1ee64a",
+  "seconds": 6.7,
+  "voices": [
+   "am_eric"
+  ]
+ },
+ "audio/d40-talk.mp3": {
+  "hash": "71de97e5adaa5a4d",
+  "seconds": 44.4,
+  "voices": [
+   "am_eric"
+  ]
+ },
+ "audio/d45-c1.mp3": {
+  "hash": "70fcfe78ea643cf6",
+  "seconds": 4.4,
+  "voices": [
+   "af_nicole"
+  ]
+ },
+ "audio/d45-c2.mp3": {
+  "hash": "0a92b8fd32cd0e69",
+  "seconds": 2.4,
+  "voices": [
+   "am_michael"
+  ]
+ },
+ "audio/d45-c3.mp3": {
+  "hash": "304137d1847d344d",
+  "seconds": 2.9,
+  "voices": [
+   "bf_isabella"
+  ]
+ },
+ "audio/d45-c4.mp3": {
+  "hash": "ff4ea01d3b24d3e9",
+  "seconds": 4.2,
+  "voices": [
+   "bm_george"
+  ]
+ },
+ "audio/d45-c5.mp3": {
+  "hash": "1d8c33809a8fdf95",
+  "seconds": 3.3,
+  "voices": [
+   "af_river"
+  ]
+ },
+ "audio/d45-c6.mp3": {
+  "hash": "9e3deadc5a4101d2",
+  "seconds": 2.5,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/d45-conv.mp3": {
+  "hash": "d1db77437fc5898b",
+  "seconds": 29.6,
+  "voices": [
+   "af_heart",
+   "am_adam"
+  ]
+ },
+ "audio/d45-talk.mp3": {
+  "hash": "fad32e48b2e5c367",
+  "seconds": 49.1,
+  "voices": [
+   "bf_emma"
+  ]
+ },
+ "audio/d46-r1.mp3": {
+  "hash": "9e7e498eb2eaff5a",
+  "seconds": 2.8,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r2.mp3": {
+  "hash": "a398010ecc347e1a",
+  "seconds": 3.6,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r3.mp3": {
+  "hash": "4ca4e00b53b3f412",
+  "seconds": 4.5,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r4.mp3": {
+  "hash": "f02ed80065c8bdab",
+  "seconds": 5.1,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r5.mp3": {
+  "hash": "4b209d8bce814b9e",
+  "seconds": 6.5,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r6.mp3": {
+  "hash": "6dc06b9c33ec0175",
+  "seconds": 6.8,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d46-r7.mp3": {
+  "hash": "bacd0ae601dbba7f",
+  "seconds": 8.9,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/d48-q1.mp3": {
+  "hash": "0bcab6217e48cd9b",
+  "seconds": 5.0,
+  "voices": [
+   "af_kore"
+  ]
+ },
+ "audio/d48-q2.mp3": {
+  "hash": "473258f219c767bb",
+  "seconds": 4.9,
+  "voices": [
+   "af_kore"
+  ]
+ },
+ "audio/d48-q3.mp3": {
+  "hash": "fcd4f178827b010b",
+  "seconds": 6.0,
+  "voices": [
+   "af_kore"
+  ]
+ },
+ "audio/d48-q4.mp3": {
+  "hash": "796334a3052cae57",
+  "seconds": 4.8,
+  "voices": [
+   "af_kore"
+  ]
+ },
  "audio/dg-l-c1.mp3": {
   "hash": "20fc389c6bf0d7ea",
   "seconds": 2.9,
@@ -1028,6 +1239,345 @@
   "seconds": 53.9,
   "voices": [
    "af_heart"
+  ]
+ },
+ "audio/mk-d42-ann1.mp3": {
+  "hash": "8b9912486f58d050",
+  "seconds": 24.4,
+  "voices": [
+   "af_bella"
+  ]
+ },
+ "audio/mk-d42-ann2.mp3": {
+  "hash": "9b617753d89632d7",
+  "seconds": 20.4,
+  "voices": [
+   "am_eric"
+  ]
+ },
+ "audio/mk-d42-conv1.mp3": {
+  "hash": "3ec1a71d945b3681",
+  "seconds": 50.2,
+  "voices": [
+   "af_nicole",
+   "am_michael"
+  ]
+ },
+ "audio/mk-d42-conv2.mp3": {
+  "hash": "e578aba3210ab9b4",
+  "seconds": 42.0,
+  "voices": [
+   "bf_emma",
+   "bm_lewis"
+  ]
+ },
+ "audio/mk-d42-i1.mp3": {
+  "hash": "5ca175f97fdacfc4",
+  "seconds": 4.8,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d42-i2.mp3": {
+  "hash": "1ed6982a15f3bcab",
+  "seconds": 4.4,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d42-i3.mp3": {
+  "hash": "04bcdbdaf8cb7f9d",
+  "seconds": 4.2,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d42-i4.mp3": {
+  "hash": "8a935074a4a12b4b",
+  "seconds": 3.8,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d42-l-c1.mp3": {
+  "hash": "c859418d06497dd7",
+  "seconds": 3.9,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d42-l-c10.mp3": {
+  "hash": "434687462d7bc931",
+  "seconds": 2.8,
+  "voices": [
+   "am_michael"
+  ]
+ },
+ "audio/mk-d42-l-c11.mp3": {
+  "hash": "b2c77576dd83201d",
+  "seconds": 2.3,
+  "voices": [
+   "bf_isabella"
+  ]
+ },
+ "audio/mk-d42-l-c12.mp3": {
+  "hash": "c0eddedef476e5de",
+  "seconds": 3.1,
+  "voices": [
+   "am_liam"
+  ]
+ },
+ "audio/mk-d42-l-c13.mp3": {
+  "hash": "eac99d1d141b123e",
+  "seconds": 3.4,
+  "voices": [
+   "af_kore"
+  ]
+ },
+ "audio/mk-d42-l-c14.mp3": {
+  "hash": "cb5d3b6751a1709c",
+  "seconds": 2.5,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/mk-d42-l-c15.mp3": {
+  "hash": "4338575ee8d2d2a1",
+  "seconds": 2.6,
+  "voices": [
+   "af_jessica"
+  ]
+ },
+ "audio/mk-d42-l-c2.mp3": {
+  "hash": "a1dc77c8ad25102a",
+  "seconds": 2.9,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-l-c3.mp3": {
+  "hash": "a3ba85a734349aa7",
+  "seconds": 3.0,
+  "voices": [
+   "af_river"
+  ]
+ },
+ "audio/mk-d42-l-c4.mp3": {
+  "hash": "29b6625603ae1443",
+  "seconds": 3.5,
+  "voices": [
+   "bm_george"
+  ]
+ },
+ "audio/mk-d42-l-c5.mp3": {
+  "hash": "c0fdf65471f48337",
+  "seconds": 3.6,
+  "voices": [
+   "af_sarah"
+  ]
+ },
+ "audio/mk-d42-l-c6.mp3": {
+  "hash": "198facbb749e5607",
+  "seconds": 2.5,
+  "voices": [
+   "am_eric"
+  ]
+ },
+ "audio/mk-d42-l-c7.mp3": {
+  "hash": "25369d9a9002ce20",
+  "seconds": 3.7,
+  "voices": [
+   "af_heart"
+  ]
+ },
+ "audio/mk-d42-l-c8.mp3": {
+  "hash": "9558a2ec8d3f3ad4",
+  "seconds": 3.9,
+  "voices": [
+   "bm_lewis"
+  ]
+ },
+ "audio/mk-d42-l-c9.mp3": {
+  "hash": "799e02abb3be4513",
+  "seconds": 5.4,
+  "voices": [
+   "af_nicole"
+  ]
+ },
+ "audio/mk-d42-r1.mp3": {
+  "hash": "136c8395a2e50668",
+  "seconds": 2.5,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r2.mp3": {
+  "hash": "1fb55aa0bf7d907f",
+  "seconds": 3.3,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r3.mp3": {
+  "hash": "0f90d8b67b0e096f",
+  "seconds": 3.9,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r4.mp3": {
+  "hash": "5843120bc859c128",
+  "seconds": 5.0,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r5.mp3": {
+  "hash": "f19a18b6199495f8",
+  "seconds": 5.2,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r6.mp3": {
+  "hash": "6f555827c9142a16",
+  "seconds": 5.9,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-r7.mp3": {
+  "hash": "012d4e92d803aa5e",
+  "seconds": 6.1,
+  "voices": [
+   "am_adam"
+  ]
+ },
+ "audio/mk-d42-talk1.mp3": {
+  "hash": "6d9163d005cf3023",
+  "seconds": 49.9,
+  "voices": [
+   "af_river"
+  ]
+ },
+ "audio/mk-d42-talk2.mp3": {
+  "hash": "6642c548c06a98fe",
+  "seconds": 55.1,
+  "voices": [
+   "bm_george"
+  ]
+ },
+ "audio/mk-d49-ann.mp3": {
+  "hash": "91f292533c9887a7",
+  "seconds": 20.1,
+  "voices": [
+   "af_river"
+  ]
+ },
+ "audio/mk-d49-conv.mp3": {
+  "hash": "5bb44c938741c7e3",
+  "seconds": 33.9,
+  "voices": [
+   "am_eric",
+   "bf_isabella"
+  ]
+ },
+ "audio/mk-d49-l-c1.mp3": {
+  "hash": "40ed46f5f15c3c9b",
+  "seconds": 3.4,
+  "voices": [
+   "af_heart"
+  ]
+ },
+ "audio/mk-d49-l-c2.mp3": {
+  "hash": "076e13eed20d01ce",
+  "seconds": 3.2,
+  "voices": [
+   "bm_daniel"
+  ]
+ },
+ "audio/mk-d49-l-c3.mp3": {
+  "hash": "b04ede946b4454fc",
+  "seconds": 2.7,
+  "voices": [
+   "af_sarah"
+  ]
+ },
+ "audio/mk-d49-l-c4.mp3": {
+  "hash": "928b196a4811b3d8",
+  "seconds": 2.7,
+  "voices": [
+   "am_eric"
+  ]
+ },
+ "audio/mk-d49-l-c5.mp3": {
+  "hash": "bf94d198ae84d723",
+  "seconds": 3.3,
+  "voices": [
+   "bf_alice"
+  ]
+ },
+ "audio/mk-d49-l-c6.mp3": {
+  "hash": "8d75216ad6524dca",
+  "seconds": 2.9,
+  "voices": [
+   "am_liam"
+  ]
+ },
+ "audio/mk-d49-r1.mp3": {
+  "hash": "222b6be4738ef717",
+  "seconds": 3.9,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r2.mp3": {
+  "hash": "dbdc55f1d325fcf1",
+  "seconds": 3.8,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r3.mp3": {
+  "hash": "d442f4da2175818d",
+  "seconds": 4.5,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r4.mp3": {
+  "hash": "d694525daf6cadf0",
+  "seconds": 5.8,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r5.mp3": {
+  "hash": "04a7ca0f542f91d5",
+  "seconds": 6.0,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r6.mp3": {
+  "hash": "caea0bd8b9796a50",
+  "seconds": 5.8,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-r7.mp3": {
+  "hash": "42483f34c0bbbe05",
+  "seconds": 7.9,
+  "voices": [
+   "bm_fable"
+  ]
+ },
+ "audio/mk-d49-talk.mp3": {
+  "hash": "e1d074fc39e4736b",
+  "seconds": 51.1,
+  "voices": [
+   "af_kore"
   ]
  }
 }

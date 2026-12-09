@@ -199,3 +199,7 @@ table.simple th, table.simple td { border-bottom: 1px solid var(--border); paddi
 .vid .facade { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(135deg, #1b2a52, #0e1730); }
 @media (max-width: 560px) { :root { font-size: 16px; } .bars .bar-row { grid-template-columns: 1fr 60px; } .bars .bar-row .track { grid-column: 1 / -1; order: 3; } }
 @media print { .topbar, .footer, #timer { display: none; } }
+
+textarea.mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; min-height: 100px; }
+.ai-panel textarea { margin: 6px 0; }
+.pron { font-family: 'Segoe UI', 'Noto Sans', system-ui, sans-serif; color: var(--muted); font-size: 1.05rem; }

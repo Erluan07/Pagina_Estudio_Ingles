@@ -1,0 +1,285 @@
+{
+ "n": 44,
+ "objectives": [
+  "Practicar el ritmo del Reading oficial (≈ 18-21 min para 50 ítems).",
+  "Dividir el tiempo: huecos (≈ 6 s c/u), daily life (≈ 90 s por set), pasaje (≈ 4 min).",
+  "Decidir cuándo avanzar sin quedarte atascado."
+ ],
+ "vocab": {
+  "theme": "Sueño y cognición",
+  "words": [
+   [
+    "distinguish",
+    "verb",
+    "to recognize as different",
+    "distinguir",
+    "They distinguish two kinds of sleep."
+   ],
+   [
+    "tissue",
+    "noun",
+    "material forming parts of an organism",
+    "tejido",
+    "The body repairs tissues."
+   ],
+   [
+    "resemble",
+    "verb",
+    "to look or be like",
+    "parecerse a",
+    "REM resembles wakefulness."
+   ],
+   [
+    "wakefulness",
+    "noun",
+    "the state of being awake",
+    "vigilia",
+    "Brain activity resembles wakefulness."
+   ],
+   [
+    "deprive",
+    "verb",
+    "to prevent from having",
+    "privar",
+    "Sleep-deprived students struggle."
+   ],
+   [
+    "insight",
+    "noun",
+    "a deep understanding",
+    "comprensión profunda",
+    "Tasks that require insight."
+   ],
+   [
+    "retain",
+    "verb",
+    "to keep in memory",
+    "retener",
+    "Students retain facts briefly."
+   ],
+   [
+    "stabilize",
+    "verb",
+    "to make steady",
+    "estabilizar",
+    "Sleep stabilizes memories."
+   ],
+   [
+    "implication",
+    "noun",
+    "a likely consequence",
+    "implicación",
+    "The findings have implications."
+   ],
+   [
+    "flexibility",
+    "noun",
+    "the ability to adapt",
+    "flexibilidad",
+    "Flexibility to apply knowledge."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d44.md",
+ "videos": {
+  "ids": [
+   "r-daily",
+   "r-cw"
+  ],
+  "search": "TOEFL Reading section time management 2026"
+ },
+ "practice": [
+  {
+   "kind": "questions",
+   "id": "d44-p1",
+   "title": "Complete the Words (10) · 1 min",
+   "minutes": 2,
+   "intro": "**Temporizador: 1 minuto** (≈ 6 s por hueco).",
+   "items": [
+    {
+     "id": "d44-cw",
+     "type": "cloze",
+     "qtype": "complete-words",
+     "q": "Completa las palabras (escribe solo las letras que faltan).",
+     "text": "{{Satel|lites}} {{orbi|ting}} the Earth {{prov|ide}} data that {{influ|ences}} many aspects of daily life, from weather forecasts to {{navig|ation}}. Researchers use {{measur|ements}} {{colle|cted}} over decades to detect {{sub|tle}} changes in sea level and ice cover. Although the {{instru|ments}} are extremely precise, {{interp|reting}} the results requires careful statistical analysis.",
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "subtype": "daily",
+   "id": "d44-p2",
+   "title": "Daily Life (3 ítems) · 3 min",
+   "minutes": 3,
+   "passage": "Subject: Library fines — new policy\n\nFrom February 1, late return fines will be calculated at €0.20 per day (previously €0.50), up to a maximum of €10 per item. Students with outstanding fines above €15 will not be able to borrow new items until the balance is paid. Fines can be paid online or at the circulation desk. Items returned on a Sunday or a public holiday will not be fined. A one-time fine waiver is available for first-year students; contact the library office to request it.",
+   "items": [
+    {
+     "id": "d44-a1",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What is the new daily fine?",
+     "options": [
+      "€0.20",
+      "€0.50",
+      "€10",
+      "€15"
+     ],
+     "answer": 0,
+     "explain": "0,20 € al día."
+    },
+    {
+     "id": "d44-a2",
+     "type": "mcq",
+     "qtype": "condition",
+     "q": "When can a student not borrow new items?",
+     "options": [
+      "When outstanding fines exceed €15",
+      "When a book is late one day",
+      "On Sundays",
+      "After February 1"
+     ],
+     "answer": 0,
+     "explain": "Multas superiores a 15 €."
+    },
+    {
+     "id": "d44-a3",
+     "type": "mcq",
+     "qtype": "condition",
+     "q": "Who can request a one-time waiver?",
+     "options": [
+      "First-year students",
+      "Everyone",
+      "Staff only",
+      "Students with no fines"
+     ],
+     "answer": 0,
+     "explain": "Estudiantes de primer año."
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "id": "d44-p3",
+   "title": "Academic passage (5 ítems) · 5 min",
+   "minutes": 5,
+   "passage": "Sleep researchers distinguish between two broad kinds of rest: non-rapid eye movement sleep and rapid eye movement, or REM, sleep. During the former, brain activity slows and the body repairs tissues; during REM, brain activity resembles wakefulness and vivid dreams occur.\n\nInterestingly, both stages seem to contribute differently to memory. Studies indicate that deep non-REM sleep helps stabilize factual knowledge, whereas REM sleep may support creative problem solving by linking distant ideas. People deprived of REM sleep perform worse on tasks that require insight, even if they remember facts equally well.\n\nThese findings carry practical implications. Students who sacrifice sleep to study may retain facts for a short time but lose the flexibility needed to apply them. Scientists therefore recommend regular sleep schedules, especially during intense learning periods.",
+   "items": [
+    {
+     "id": "d44-r1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the passage mainly about?",
+     "options": [
+      "How different sleep stages contribute to different kinds of memory and thinking",
+      "How dreams are interpreted",
+      "Why students should study less",
+      "The history of sleep research"
+     ],
+     "answer": 0,
+     "explain": "Etapas de sueño y función cognitiva."
+    },
+    {
+     "id": "d44-r2",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "According to the passage, what does deep non-REM sleep help stabilize?",
+     "options": [
+      "Factual knowledge",
+      "Creative problem solving",
+      "Vivid dreams",
+      "Wakefulness"
+     ],
+     "answer": 0,
+     "explain": "Conocimiento factual."
+    },
+    {
+     "id": "d44-r3",
+     "type": "mcq",
+     "qtype": "vocab",
+     "q": "\"deprived of\" is closest in meaning to",
+     "options": [
+      "lacking",
+      "rewarded with",
+      "accustomed to",
+      "interested in"
+     ],
+     "answer": 0,
+     "explain": "deprived of = privado de."
+    },
+    {
+     "id": "d44-r4",
+     "type": "mcq",
+     "qtype": "organization",
+     "q": "Why does the author mention people deprived of REM sleep?",
+     "options": [
+      "To provide evidence that REM supports insight",
+      "To criticize studies",
+      "To describe dreams",
+      "To define memory"
+     ],
+     "answer": 0,
+     "explain": "Evidencia sobre insight."
+    },
+    {
+     "id": "d44-r5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about students who sacrifice sleep?",
+     "options": [
+      "They may struggle to apply what they learned",
+      "They remember nothing",
+      "They sleep more later",
+      "They become more creative"
+     ],
+     "answer": 0,
+     "explain": "Retienen datos pero pierden flexibilidad."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d44-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "In timed Reading, the best order is usually",
+   "options": [
+    "Complete the Words, then Daily Life, then the passage",
+    "read every text twice",
+    "start with the hardest question",
+    "answer randomly"
+   ],
+   "answer": 0,
+   "explain": "Primero lo más seguro y rápido."
+  },
+  {
+   "id": "d44-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "If a question takes more than a minute, you should",
+   "options": [
+    "choose the best option and move on",
+    "keep working until solved",
+    "skip the section",
+    "leave it blank"
+   ],
+   "answer": 0,
+   "explain": "No hay vuelta atrás: avanza."
+  },
+  {
+   "id": "d44-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Approximate time guide for the real Reading section (≈ 18-21 min, 50 items):",
+   "options": [
+    "about 6 s per Complete the Words blank",
+    "2 minutes per blank",
+    "10 minutes per blank",
+    "no limits"
+   ],
+   "answer": 0,
+   "explain": "Los 30 huecos deben ir rápido para dejar tiempo a lo demás."
+  }
+ ]
+}

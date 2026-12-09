@@ -1,0 +1,265 @@
+{
+ "n": 41,
+ "objectives": [
+  "Hacer inferencias sobre actitudes y causas en textos de historia y arte.",
+  "Entender la ironía y las relaciones de influencia entre movimientos.",
+  "Practicar un set de Daily Life sobre una visita."
+ ],
+ "vocab": {
+  "theme": "Historia y arte",
+  "words": [
+   [
+    "obsolete",
+    "adj",
+    "no longer used or needed",
+    "obsoleto",
+    "Typewriters became obsolete."
+   ],
+   [
+    "realism",
+    "noun",
+    "representing things as they are",
+    "realismo",
+    "Realism dominated the era."
+   ],
+   [
+    "fleeting",
+    "adj",
+    "lasting a very short time",
+    "fugaz",
+    "Fleeting effects of light."
+   ],
+   [
+    "brushstroke",
+    "noun",
+    "a mark made by a brush",
+    "pincelada",
+    "Quick brushstrokes."
+   ],
+   [
+    "canvas",
+    "noun",
+    "the cloth surface for painting",
+    "lienzo",
+    "A large canvas."
+   ],
+   [
+    "composition",
+    "noun",
+    "the arrangement of elements",
+    "composición",
+    "An off-center composition."
+   ],
+   [
+    "mock",
+    "verb",
+    "to make fun of",
+    "burlarse de",
+    "Critics mocked the style."
+   ],
+   [
+    "echo",
+    "verb",
+    "to repeat or resemble",
+    "hacerse eco de",
+    "The design echoes snapshots."
+   ],
+   [
+    "movement",
+    "noun",
+    "a group with a shared aim",
+    "movimiento",
+    "The Impressionist movement."
+   ],
+   [
+    "owe a debt to",
+    "phrase",
+    "to be influenced by",
+    "deber algo a",
+    "The style owed a debt to photography."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d41.md",
+ "videos": {
+  "ids": [],
+  "search": "TOEFL reading history art passage inference"
+ },
+ "practice": [
+  {
+   "kind": "reading",
+   "id": "d41-p1",
+   "title": "Photography and Painting (≈ 160 palabras)",
+   "minutes": 15,
+   "passage": "When photography became widespread in the 1850s, many painters feared it would make their craft obsolete. If a camera could capture reality in seconds, what was the purpose of spending weeks reproducing a landscape on canvas? Yet the opposite occurred: photography freed painting from the duty of realism.\n\nImpressionist painters such as Claude Monet responded by focusing on what cameras of the time could not record: the fleeting effects of light and color. They painted outdoors, using quick brushstrokes to capture a moment rather than a precise scene. Contemporary critics mocked the results as unfinished sketches, and the movement's very name originated as an insult.\n\nIronically, the new style also owed a debt to photography. Unusual cropping and off-center compositions, which feel modern today, echoed the accidental framing of early snapshots.",
+   "items": [
+    {
+     "id": "d41-r1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the main idea of the passage?",
+     "options": [
+      "Photography changed painting by pushing artists toward new goals like capturing light",
+      "Painters stopped using color",
+      "Photography was invented by Monet",
+      "Critics loved Impressionism"
+     ],
+     "answer": 0,
+     "explain": "Foto → liberación del realismo → impresionismo."
+    },
+    {
+     "id": "d41-r2",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about early Impressionist paintings?",
+     "options": [
+      "Critics initially considered them unfinished",
+      "They were highly realistic",
+      "They were all painted indoors",
+      "They were made with cameras"
+     ],
+     "answer": 0,
+     "explain": "«mocked the results as unfinished sketches»."
+    },
+    {
+     "id": "d41-r3",
+     "type": "mcq",
+     "qtype": "vocab",
+     "q": "The word \"obsolete\" is closest in meaning to",
+     "options": [
+      "no longer useful",
+      "famous",
+      "expensive",
+      "beautiful"
+     ],
+     "answer": 0,
+     "explain": "obsolete = obsoleto."
+    },
+    {
+     "id": "d41-r4",
+     "type": "mcq",
+     "qtype": "purpose",
+     "q": "Why does the author mention the origin of the name \"Impressionism\"?",
+     "options": [
+      "To show how critics viewed the movement at first",
+      "To explain French grammar",
+      "To praise Monet",
+      "To describe cameras"
+     ],
+     "answer": 0,
+     "explain": "El nombre nació como insulto."
+    },
+    {
+     "id": "d41-r5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "Which statement would the author most likely agree with?",
+     "options": [
+      "Photography influenced painting in ways that were not obvious at first",
+      "Photography harmed painting permanently",
+      "Painters ignored photography",
+      "Cameras could record fleeting light perfectly in the 1850s"
+     ],
+     "answer": 0,
+     "explain": "«Ironically, the new style also owed a debt to photography»."
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "subtype": "daily",
+   "id": "d41-p2",
+   "title": "Daily Life · visita al museo",
+   "minutes": 6,
+   "passage": "Subject: Art History 201 — Museum visit, Friday\n\nDear students,\n\nOn Friday, we will visit the City Art Museum instead of meeting in the lecture hall. The bus leaves from the main entrance at 9:15 sharp and returns by 12:30. Admission is free for students with a valid ID; please do not forget it. Bring a notebook, as you will write a one-page response to a painting of your choice. Photography is allowed, but without flash. If you cannot attend, you must submit a short written analysis of any painting by Wednesday of next week.",
+   "items": [
+    {
+     "id": "d41-a1",
+     "type": "mcq",
+     "qtype": "condition",
+     "q": "What must students bring to get free admission?",
+     "options": [
+      "A valid student ID",
+      "A notebook",
+      "A camera",
+      "A bus ticket"
+     ],
+     "answer": 0,
+     "explain": "Entrada gratuita con carné de estudiante válido."
+    },
+    {
+     "id": "d41-a2",
+     "type": "mcq",
+     "qtype": "condition",
+     "q": "What must a student who cannot attend do?",
+     "options": [
+      "Submit a written analysis of a painting",
+      "Visit the museum alone",
+      "Skip the assignment",
+      "Call the professor"
+     ],
+     "answer": 0,
+     "explain": "Entregar un análisis escrito antes del miércoles."
+    },
+    {
+     "id": "d41-a3",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What is not allowed in the museum?",
+     "options": [
+      "Photography with flash",
+      "Photography",
+      "Notebooks",
+      "Bus travel"
+     ],
+     "answer": 0,
+     "explain": "Se permite fotografía sin flash."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d41-q1",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "\"Ironically\" signals",
+   "options": [
+    "a result opposite to what was expected",
+    "a definition",
+    "a list",
+    "a date"
+   ],
+   "answer": 0,
+   "explain": "Ironía: algo inesperado."
+  },
+  {
+   "id": "d41-q2",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "\"fleeting\" means",
+   "options": [
+    "lasting a very short time",
+    "very large",
+    "expensive",
+    "colorful"
+   ],
+   "answer": 0,
+   "explain": "fleeting = fugaz."
+  },
+  {
+   "id": "d41-q3",
+   "type": "mcq",
+   "qtype": "inference",
+   "q": "\"Contemporary critics mocked…\" refers to critics",
+   "options": [
+    "of that time",
+    "of today",
+    "from another country",
+    "who were painters"
+   ],
+   "answer": 0,
+   "explain": "contemporary = de la misma época."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "n": 37,
+ "objectives": [
+  "Entender relaciones biológicas (simbiosis) y procesos en pasajes cortos.",
+  "Detectar el grado de certeza del autor (may, can, indicate).",
+  "Completar 10 huecos con vocabulario de ciencias de la vida."
+ ],
+ "vocab": {
+  "theme": "Ciencias de la vida",
+  "words": [
+   [
+    "filament",
+    "noun",
+    "a thin thread-like structure",
+    "filamento",
+    "Fungal filaments wrap around roots."
+   ],
+   [
+    "nutrient",
+    "noun",
+    "a substance needed for growth",
+    "nutriente",
+    "Plants absorb nutrients from soil."
+   ],
+   [
+    "seedling",
+    "noun",
+    "a very young plant",
+    "plántula",
+    "Shaded seedlings grow slowly."
+   ],
+   [
+    "transfer",
+    "verb",
+    "to move from one place to another",
+    "transferir",
+    "Sugars transfer between trees."
+   ],
+   [
+    "signal",
+    "noun",
+    "a message or sign",
+    "señal",
+    "Chemical signals travel through roots."
+   ],
+   [
+    "supply",
+    "verb",
+    "to provide",
+    "suministrar",
+    "The tree supplies sugars."
+   ],
+   [
+    "neighboring",
+    "adj",
+    "next to or near",
+    "vecino",
+    "Neighboring trees share resources."
+   ],
+   [
+    "ecological",
+    "adj",
+    "related to ecosystems",
+    "ecológico",
+    "Ecological importance."
+   ],
+   [
+    "survival",
+    "noun",
+    "continuing to live",
+    "supervivencia",
+    "Seedling survival rates."
+   ],
+   [
+    "cautious",
+    "adj",
+    "careful to avoid risk",
+    "cauteloso",
+    "A cautious conclusion."
+   ]
+  ]
+ },
+ "lesson": "data/lessons/d37.md",
+ "videos": {
+  "ids": [],
+  "search": "TOEFL reading biology passage practice"
+ },
+ "practice": [
+  {
+   "kind": "reading",
+   "id": "d37-p1",
+   "title": "The wood wide web (≈ 170 palabras)",
+   "minutes": 15,
+   "passage": "Beneath a forest floor lies a hidden network. Most trees form partnerships with fungi, whose thread-like filaments, called hyphae, wrap around or enter tree roots. In this relationship, known as mycorrhiza, the fungus gathers water and minerals from the soil, while the tree supplies sugars produced by photosynthesis.\n\nSome researchers have proposed that these fungal threads connect neighboring trees, forming a \"wood wide web\" through which nutrients and chemical signals may travel. Experiments with labeled carbon showed that sugars can indeed move between trees via fungi, especially from large, sunny trees to shaded seedlings.\n\nHowever, scientists disagree about how much this matters in natural forests. Critics argue that laboratory conditions exaggerate the flow, and that evidence for benefits to seedling survival is limited. A cautious conclusion is that fungal networks exist and can transfer resources, but their ecological importance may vary from one forest to another.",
+   "items": [
+    {
+     "id": "d37-r1",
+     "type": "mcq",
+     "qtype": "main-idea",
+     "q": "What is the passage mainly about?",
+     "options": [
+      "Fungal networks connecting trees and the debate about their importance",
+      "How to grow mushrooms",
+      "Why forests are shrinking",
+      "How trees make sugar"
+     ],
+     "answer": 0,
+     "explain": "Redes micorrícicas + debate."
+    },
+    {
+     "id": "d37-r2",
+     "type": "mcq",
+     "qtype": "detail",
+     "q": "What does the fungus receive from the tree?",
+     "options": [
+      "Sugars",
+      "Water",
+      "Minerals",
+      "Seeds"
+     ],
+     "answer": 0,
+     "explain": "El árbol aporta azúcares de la fotosíntesis."
+    },
+    {
+     "id": "d37-r3",
+     "type": "mcq",
+     "qtype": "vocab",
+     "q": "The word \"exaggerate\" is closest in meaning to",
+     "options": [
+      "make seem larger than reality",
+      "hide",
+      "measure",
+      "reduce"
+     ],
+     "answer": 0,
+     "explain": "exaggerate = exagerar."
+    },
+    {
+     "id": "d37-r4",
+     "type": "mcq",
+     "qtype": "purpose",
+     "q": "Why does the author mention experiments with labeled carbon?",
+     "options": [
+      "To show evidence that sugars can move between trees",
+      "To criticize researchers",
+      "To explain photosynthesis",
+      "To describe hyphae"
+     ],
+     "answer": 0,
+     "explain": "Es la evidencia experimental."
+    },
+    {
+     "id": "d37-r5",
+     "type": "mcq",
+     "qtype": "inference",
+     "q": "What can be inferred about the \"wood wide web\" idea?",
+     "options": [
+      "It is supported in part but its importance is still debated",
+      "It has been proven false",
+      "It applies equally to all forests",
+      "It was invented by farmers"
+     ],
+     "answer": 0,
+     "explain": "El texto concluye con cautela."
+    }
+   ]
+  },
+  {
+   "kind": "questions",
+   "id": "d37-p2",
+   "title": "Complete the Words · Arrecifes (10)",
+   "minutes": 6,
+   "items": [
+    {
+     "id": "d37-cw",
+     "type": "cloze",
+     "qtype": "complete-words",
+     "q": "Completa las palabras (escribe solo las letras que faltan).",
+     "text": "Coral reefs host an {{extraor|dinary}} {{diver|sity}} of marine life, yet they are highly {{sensi|tive}} to changes in water {{temper|ature}}. When heat stress {{pers|ists}}, corals expel the algae living in their {{tiss|ues}}, which leaves them pale and {{vulne|rable}}. Researchers are {{curre|ntly}} testing methods to strengthen reefs, including {{selec|tive}} breeding of {{resil|ient}} species.",
+     "explain": ""
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "d37-q1",
+   "type": "mcq",
+   "qtype": "vocab",
+   "q": "\"symbiosis\" in biology means",
+   "options": [
+    "a relationship in which both organisms benefit",
+    "a fight",
+    "a lack of food",
+    "a type of plant"
+   ],
+   "answer": 0,
+   "explain": "En la micorriza ambos se benefician (mutualismo)."
+  },
+  {
+   "id": "d37-q2",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "Cautious words such as \"may\", \"might\" and \"can\" in a science passage signal",
+   "options": [
+    "uncertainty or a possibility",
+    "a proven fact",
+    "an order",
+    "a definition"
+   ],
+   "answer": 0,
+   "explain": "El autor no afirma con certeza."
+  },
+  {
+   "id": "d37-q3",
+   "type": "mcq",
+   "qtype": "strategy",
+   "q": "In life-science texts, a process is often described in",
+   "options": [
+    "steps or stages",
+    "a poem",
+    "a list of names only",
+    "a map"
+   ],
+   "answer": 0,
+   "explain": "Secuencias y etapas."
+  }
+ ]
+}
